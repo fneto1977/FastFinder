@@ -3,139 +3,137 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0A9766D13D7E23B5A385E2EB38332CBD /* MASShortcutMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 71170E4E2771D185598BE05475B68E69 /* MASShortcutMonitor.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		13402CE5F4735541F39FB2BF3EF1FCE4 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3F9A54527969DF998A02A8AF3605D68 /* Carbon.framework */; };
-		152CEDF82FC412653BB341B22FD6BF36 /* zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 262F9C963F67BB43B77AEBFCCACE7C2E /* zh-Hans.lproj */; };
-		15AC280E3D6F155D728A03E45F2993D2 /* MASLocalization.m in Sources */ = {isa = PBXBuildFile; fileRef = 2EAD18341A993AF2033A3FB2D21AA783 /* MASLocalization.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		1B3D3715020EEC303D74B0293584A4DD /* MASKeyCodes.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A7023C612FF3F139AE89D62A61C7A13 /* MASKeyCodes.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		1E97A6A99687D357B0DDDAF809CAA85B /* MASShortcutBinder.m in Sources */ = {isa = PBXBuildFile; fileRef = 36695E6AC45B850D887F4F00D8CE1EE9 /* MASShortcutBinder.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		2675787E42E49AB7CCDACC8000111E55 /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 038D200C5F73B8EFF0A93DF4E6E1BD90 /* fr.lproj */; };
-		268CC61CBFD6053E383C0B1BF928E3CE /* MASShortcut.h in Headers */ = {isa = PBXBuildFile; fileRef = 4EA5D3E1505005EA05EF0615090F48F8 /* MASShortcut.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		2CD33FDD1B07C35C9E72AE82BE6D8C42 /* MASHotKey.h in Headers */ = {isa = PBXBuildFile; fileRef = BC6E28893186CA3688715CA60BFC32E0 /* MASHotKey.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		2DD77B833AF7A5ACFB8C4AA78EC76C5B /* nl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = B4F45EF1CC04352F093E8BF2B47F48B1 /* nl.lproj */; };
-		3B2A8DCFD65FCBA176649604F70AF669 /* MASShortcutView.h in Headers */ = {isa = PBXBuildFile; fileRef = 20E469613DEEF5698CC2E0658385B3A7 /* MASShortcutView.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		3D0C2E0C33F9EA54337C030240596AD0 /* MASShortcutView.m in Sources */ = {isa = PBXBuildFile; fileRef = 9B3E9B40B057B9FEE6019C779F14C5A8 /* MASShortcutView.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		3F221170CCAFC0316D903185BC7B1A8D /* Shortcut.h in Headers */ = {isa = PBXBuildFile; fileRef = 7431A6D435BC007D466649E2A7BAC1A9 /* Shortcut.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		48EF32E518CD86E309436431998B7AF6 /* ko.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 66963E9C1F04B976EC0D1830456B912C /* ko.lproj */; };
-		69F176A2296A434FF4FF4F86EE603F2C /* MASDictionaryTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 2414CC14D6996F009EBA016B98439675 /* MASDictionaryTransformer.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		7062A40EC94CA50AAD3B13241C1556C7 /* MASHotKey.m in Sources */ = {isa = PBXBuildFile; fileRef = 55A11AB5D416530A484DAD1F97D9E010 /* MASHotKey.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		809781FEAE146C1B28977048285F9BA9 /* cs.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 8C406EEFC562A5DDF90E7181CB08331B /* cs.lproj */; };
-		81D7BE786BEEE938AF2ED51F78DEB2CC /* ja.lproj in Resources */ = {isa = PBXBuildFile; fileRef = FD95351169AD17DCD8AE7D859C1D6BC1 /* ja.lproj */; };
-		910201665F82851DA3E2AA62199F323D /* MASShortcutView+Bindings.m in Sources */ = {isa = PBXBuildFile; fileRef = FD619B73B50911A58B096529F52A50A7 /* MASShortcutView+Bindings.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		971CA741D07CC1327015E44B80F5A3CA /* MASShortcut.m in Sources */ = {isa = PBXBuildFile; fileRef = BA53FE178C20D7B44CF09D6CE340DB43 /* MASShortcut.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		A6C12F9A1B3C34DA6E3FC1B1BF9DF4C5 /* pl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = EFDE7A909E6986B29687C1E0DEFF2C69 /* pl.lproj */; };
-		AED82647D054C4AC5D4CF51A61B9FC3C /* MASShortcutView+Bindings.h in Headers */ = {isa = PBXBuildFile; fileRef = 8AD57029FEF1D175476848C76ACD611D /* MASShortcutView+Bindings.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		AF30591E791B5E936636F3BF5DB79B41 /* MASLocalization.h in Headers */ = {isa = PBXBuildFile; fileRef = 6247799F171A0B65576998B4116F1F4E /* MASLocalization.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		AF921FF99D95C00932B3349359C8CCAB /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2404E18B631A74AD670CE1609A7080BF /* en.lproj */; };
-		B4D57F4314795A0E98D8DE0F040AB2C0 /* MASDictionaryTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8ED853B9DF49E5C90CCA069BB3F2B43B /* MASDictionaryTransformer.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		B602B7BA490A10CD4287F0A4CCF41AF5 /* MASShortcutMonitor.h in Headers */ = {isa = PBXBuildFile; fileRef = FC87DC0EA27BB8249F80FAE5FC10020C /* MASShortcutMonitor.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		BE72F322E1440D11B8BEA5EB2A929B8D /* MASShortcut-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F2035E0B6B08D4683931B31919D5194 /* MASShortcut-dummy.m */; };
-		C56D6E6F8CBB5E0806AC0D3AA1D2E455 /* MASShortcutValidator.h in Headers */ = {isa = PBXBuildFile; fileRef = BE890D74FF5505CA2C7D20BDC9D0402A /* MASShortcutValidator.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		C8C377A5744DA7A5A0DA48FA84F441C5 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 78F9F8E649E49E4C70E42BE6425BF7C3 /* AppKit.framework */; };
-		CA54D9127C91E419B8EF07C33BD873E6 /* MASShortcutValidator.m in Sources */ = {isa = PBXBuildFile; fileRef = CA5C2484673E6954903EEDF333085965 /* MASShortcutValidator.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
-		CE371844FD3F811C7CE1D30EE23A0BCF /* zh-Hant.lproj in Resources */ = {isa = PBXBuildFile; fileRef = A9C4628298B582F17383E31ED11A5F08 /* zh-Hant.lproj */; };
-		CE654E54F27A23BB37809D1EA42D8C42 /* MASShortcutBinder.h in Headers */ = {isa = PBXBuildFile; fileRef = 9775F916524923D2392B56450009DFB7 /* MASShortcutBinder.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		DE887B54C645E0989E90092936F1CE83 /* it.lproj in Resources */ = {isa = PBXBuildFile; fileRef = BC5C51BB4780191957F415BC673514BE /* it.lproj */; };
-		E4322246B716DCD962A02035C28E5484 /* ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 605EBDBCA1616C656042B471811F6C71 /* ru.lproj */; };
-		EB8798EAB7847D96CB8B4D74F6A25D0D /* de.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 19DD9FCBCB8B9347A5BE1D983DEE6192 /* de.lproj */; };
-		F0C25D775D99667DED2B817A782C6867 /* MASKeyMasks.h in Headers */ = {isa = PBXBuildFile; fileRef = 819F2EB6B7FFAB4121876D2654ACD028 /* MASKeyMasks.h */; settings = {ATTRIBUTES = (Project, ); }; };
-		F13E91B51DBE2C835B39E8A4FED21E13 /* Pods-FastFinder-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = AE5DB4DDB406BC3996FAD4E88A7314E0 /* Pods-FastFinder-dummy.m */; };
-		FA51AD0BC963E0B288C215E035599E2E /* es.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 857F9CF0E370084DD45F7EE72F210D08 /* es.lproj */; };
+		0806A604959755EB72DA9CAD11708B1D /* pl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 01D1B7683114596CF14B5E13BFC8AF42 /* pl.lproj */; };
+		08719A8C8CC1B48267EBD43F5C9AB837 /* MASDictionaryTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 7676C3B26A9B86E37AA50EC138436F9B /* MASDictionaryTransformer.m */; };
+		0B980CBBBD4A0B4448DEDF095AC4B907 /* zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 1343BAE7A185201528A0967C6C99A1D2 /* zh-Hans.lproj */; };
+		113B5B66000F8A3A0CD82012436E6DE7 /* ja.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 26F080F04A037AE38357E6C88D178EB9 /* ja.lproj */; };
+		11D2D04E7D33D7246A346F29E1808ED8 /* MASShortcutView+Bindings.m in Sources */ = {isa = PBXBuildFile; fileRef = 17452345A28BB50A9700ABA320748682 /* MASShortcutView+Bindings.m */; };
+		1307F575076C13B3794D807B5C5D4EBF /* MASLocalization.h in Headers */ = {isa = PBXBuildFile; fileRef = B1A89F1B8004D3A0D3BF1084EF0BE4DE /* MASLocalization.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1C8F31F07D1B3492400F82467C3BA957 /* MASShortcutView+Bindings.h in Headers */ = {isa = PBXBuildFile; fileRef = 14EA2A9B459ECEEA775431DA3EB2A5D4 /* MASShortcutView+Bindings.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		22F3354FC278006C8AC042F79C76FC89 /* MASShortcutBinder.m in Sources */ = {isa = PBXBuildFile; fileRef = 6C9F74EF282350C7227DD9FC0EED2D2C /* MASShortcutBinder.m */; };
+		303BE4FD8ABCC09C2704DC61ADD26D2E /* MASShortcut.h in Headers */ = {isa = PBXBuildFile; fileRef = 0C9E3F82895826EC3429F4127689ECE5 /* MASShortcut.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		380AFD82FB3886047BCB66BF4C2228B0 /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 684D0B87C965EFB3B88214A3281DC7B0 /* en.lproj */; };
+		3ACFF2A4DE6C877374C5BB069B5BE06F /* Shortcut.h in Headers */ = {isa = PBXBuildFile; fileRef = 53F25B3236FD6677722479D211639CFF /* Shortcut.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		492D129D72EC05FEFDAC9D1BEABE6CB9 /* MASDictionaryTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 21B105E18694A882B57DD4BD3A6F6256 /* MASDictionaryTransformer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4C37101A028A6803F9F1F74D9AD0F9AD /* MASShortcutView.h in Headers */ = {isa = PBXBuildFile; fileRef = 90964912F814E0D95633F971225EC84E /* MASShortcutView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4F595BCEEF37D01BF19852BC55F11291 /* MASShortcut-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 147F5865791F81A6ED8BADBFBD1D73F7 /* MASShortcut-dummy.m */; };
+		5ACD5F15A61D6C78D4D90ACB5AC3901F /* MASShortcutValidator.h in Headers */ = {isa = PBXBuildFile; fileRef = 360118312D79F99A3E075995B4ED34FB /* MASShortcutValidator.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5C82B82AF151F6A9662375B6FBC56CB7 /* MASShortcut.m in Sources */ = {isa = PBXBuildFile; fileRef = 19BFB42BB497ABDB4FF36FF9CB713D18 /* MASShortcut.m */; };
+		5FE279655D1BB506FD04BE5E9A3D2599 /* nl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 7429607BBE4A8B44C3BEE16C68E83C57 /* nl.lproj */; };
+		672D4634D36BDE644F0AD6FC445BF491 /* ko.lproj in Resources */ = {isa = PBXBuildFile; fileRef = D0711E0C0AC861BFC13346BB0AAFF493 /* ko.lproj */; };
+		6BD22056D967EE1BCA2F487E94F193D0 /* MASShortcutView.m in Sources */ = {isa = PBXBuildFile; fileRef = EADDE186FB750383E712627BF2F89678 /* MASShortcutView.m */; };
+		6D55ED470F4E61BDCDB2611ED6269377 /* sv.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 638590A5D01083FEEC78366EA696572C /* sv.lproj */; };
+		6FDE97E46A1AF584D19927736EF0D262 /* MASLocalization.m in Sources */ = {isa = PBXBuildFile; fileRef = 52C9CB2142D6669892AA57B9E88277BD /* MASLocalization.m */; };
+		7337A875B3386E2D44E001D64B7A8480 /* MASShortcutMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F3ED0959BD1F8AACE378255540F5A7C /* MASShortcutMonitor.m */; };
+		75F5C3E738A372C11FBB33687C000D57 /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C3FCB12A3AB589F42A49E962B929A850 /* fr.lproj */; };
+		7C4312EE2DEA9E271222C1AD3E0C4081 /* MASShortcutMonitor.h in Headers */ = {isa = PBXBuildFile; fileRef = 6C8A0B61D7814444F493C7682E2904C3 /* MASShortcutMonitor.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8A47B10179DD14D9AFD94F910DD72CC9 /* de.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C445A6DD71289997F76F58B45D8E55A7 /* de.lproj */; };
+		97F463DA1A18EFF518814C1CE30F6C1C /* zh-Hant.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 3648F54739C736967F214E4F8E7181A1 /* zh-Hant.lproj */; };
+		9855B3E9FD291156C53F9528E097DC5D /* pt.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 6F26998CCBE2F320978592A66740A7F1 /* pt.lproj */; };
+		9D96162AE9FDB2860C0C93D5BB611101 /* it.lproj in Resources */ = {isa = PBXBuildFile; fileRef = AA51466318F762D297DFBA4B6705DBA4 /* it.lproj */; };
+		A56F507131B5D2FF78B1AAA19A84D841 /* MASKeyCodes.h in Headers */ = {isa = PBXBuildFile; fileRef = 75F7A46177DBAF2DBC9D60B21C29140A /* MASKeyCodes.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A9129F698663FFE73D0D2B8E70359DEB /* MASShortcutBinder.h in Headers */ = {isa = PBXBuildFile; fileRef = D28BC79EDAC10F30CEF04A23922B010A /* MASShortcutBinder.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B08C5230D635DD8D5F1F3C3157A77391 /* MASHotKey.h in Headers */ = {isa = PBXBuildFile; fileRef = 835282D46C66C64979B6F82296B7A8BA /* MASHotKey.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B5C2053D8E1735FA93C942DDD996DFCF /* MASHotKey.m in Sources */ = {isa = PBXBuildFile; fileRef = 75EA81ADDA17538C8CB4BD989BA6AA99 /* MASHotKey.m */; };
+		BE1A99795E6F9FF6694DC72CADDD59C3 /* Pods-FastFinder-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 955F32CC0D1BE746FBAC822714263028 /* Pods-FastFinder-dummy.m */; };
+		C9587DFCE0C448CF50E55D46F0C95A53 /* ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 89BD197A25E32CA32673CB8D0FA69BCF /* ru.lproj */; };
+		D15AE3065B7126EBCC6267D890E4F9BD /* MASKeyMasks.h in Headers */ = {isa = PBXBuildFile; fileRef = 737EACF99303C1DF6A9A11796A23DE58 /* MASKeyMasks.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D561C1042235C19CD76734B8B0E1B3D2 /* MASShortcutValidator.m in Sources */ = {isa = PBXBuildFile; fileRef = 10B1F2D477FACB5612AE8F8D334BD56A /* MASShortcutValidator.m */; };
+		E4FF627D858396CD6CFCFF90DC0333C5 /* es.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 5E2080878F5B182D9A63B59A1E6E4A92 /* es.lproj */; };
+		E61F6E4ED12B3D265F094030260DDCB7 /* cs.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 40FEE2C5048FB9CDD62513583F3A1B50 /* cs.lproj */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		5642D0E518B3FBA6B61D9C8FBBFC4255 /* PBXContainerItemProxy */ = {
+		0B30F28ED7C05088B214A1B6C7745A4B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = EFDF8760357C7155DC998B07DA47FC7B;
+			remoteGlobalIDString = 73C37A16ECCEAD845651DCDEE95675BE;
 			remoteInfo = "MASShortcut-MASShortcut";
 		};
-		CEDA0363435B12057C2B515053758D08 /* PBXContainerItemProxy */ = {
+		89267825216CAD2156B63878FDA4D815 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 338638B5C7A527690EBDED0637756896;
+			remoteGlobalIDString = 2B2B481A164695722839BD581D442457;
 			remoteInfo = MASShortcut;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		038D200C5F73B8EFF0A93DF4E6E1BD90 /* fr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = fr.lproj; sourceTree = "<group>"; };
-		0642A37BB9157A1368182CC268C84B48 /* Pods-FastFinder.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FastFinder.debug.xcconfig"; sourceTree = "<group>"; };
-		0B4C3144C787D9870430F5A88E7B57FA /* Pods-FastFinder-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FastFinder-acknowledgements.markdown"; sourceTree = "<group>"; };
-		1626FBD3250AAEEC0AFCA90FCA5E4E52 /* MASShortcut.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MASShortcut.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
-		19DD9FCBCB8B9347A5BE1D983DEE6192 /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = de.lproj; sourceTree = "<group>"; };
-		20E469613DEEF5698CC2E0658385B3A7 /* MASShortcutView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutView.h; path = Framework/MASShortcutView.h; sourceTree = "<group>"; };
-		2404E18B631A74AD670CE1609A7080BF /* en.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = en.lproj; sourceTree = "<group>"; };
-		2414CC14D6996F009EBA016B98439675 /* MASDictionaryTransformer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASDictionaryTransformer.h; path = Framework/MASDictionaryTransformer.h; sourceTree = "<group>"; };
-		262F9C963F67BB43B77AEBFCCACE7C2E /* zh-Hans.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hans.lproj"; sourceTree = "<group>"; };
-		2EAD18341A993AF2033A3FB2D21AA783 /* MASLocalization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASLocalization.m; path = Framework/MASLocalization.m; sourceTree = "<group>"; };
-		36695E6AC45B850D887F4F00D8CE1EE9 /* MASShortcutBinder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutBinder.m; path = Framework/MASShortcutBinder.m; sourceTree = "<group>"; };
-		44FC67685D83C63CF4C6C0D9943449E5 /* Pods-FastFinder-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-FastFinder-frameworks.sh"; sourceTree = "<group>"; };
-		4ABF22BA082314E781B0AA36E9E238C4 /* MASShortcut.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MASShortcut.xcconfig; sourceTree = "<group>"; };
-		4EA5D3E1505005EA05EF0615090F48F8 /* MASShortcut.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcut.h; path = Framework/MASShortcut.h; sourceTree = "<group>"; };
-		55A11AB5D416530A484DAD1F97D9E010 /* MASHotKey.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASHotKey.m; path = Framework/MASHotKey.m; sourceTree = "<group>"; };
-		5BAF377C4E8EF2A53E3ACA62B79CD7E7 /* ResourceBundle-MASShortcut-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MASShortcut-Info.plist"; sourceTree = "<group>"; };
-		601BFADECE1581A6040845DF4CED4799 /* Pods-FastFinder-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-FastFinder-resources.sh"; sourceTree = "<group>"; };
-		605EBDBCA1616C656042B471811F6C71 /* ru.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ru.lproj; sourceTree = "<group>"; };
-		6247799F171A0B65576998B4116F1F4E /* MASLocalization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASLocalization.h; path = Framework/MASLocalization.h; sourceTree = "<group>"; };
-		66963E9C1F04B976EC0D1830456B912C /* ko.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ko.lproj; sourceTree = "<group>"; };
-		71170E4E2771D185598BE05475B68E69 /* MASShortcutMonitor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutMonitor.m; path = Framework/MASShortcutMonitor.m; sourceTree = "<group>"; };
-		71EBFE5A51107E920D5E152921C7E26D /* Pods-FastFinder-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FastFinder-acknowledgements.plist"; sourceTree = "<group>"; };
-		7431A6D435BC007D466649E2A7BAC1A9 /* Shortcut.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Shortcut.h; path = Framework/Shortcut.h; sourceTree = "<group>"; };
-		78F9F8E649E49E4C70E42BE6425BF7C3 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework; sourceTree = DEVELOPER_DIR; };
-		797C0AD5D8B550A4645957AE2CBB4943 /* libMASShortcut.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libMASShortcut.a; sourceTree = BUILT_PRODUCTS_DIR; };
-		819F2EB6B7FFAB4121876D2654ACD028 /* MASKeyMasks.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASKeyMasks.h; path = Framework/MASKeyMasks.h; sourceTree = "<group>"; };
-		857F9CF0E370084DD45F7EE72F210D08 /* es.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = es.lproj; sourceTree = "<group>"; };
-		8A7023C612FF3F139AE89D62A61C7A13 /* MASKeyCodes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASKeyCodes.h; path = Framework/MASKeyCodes.h; sourceTree = "<group>"; };
-		8AD57029FEF1D175476848C76ACD611D /* MASShortcutView+Bindings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MASShortcutView+Bindings.h"; path = "Framework/MASShortcutView+Bindings.h"; sourceTree = "<group>"; };
-		8C406EEFC562A5DDF90E7181CB08331B /* cs.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = cs.lproj; sourceTree = "<group>"; };
-		8ED853B9DF49E5C90CCA069BB3F2B43B /* MASDictionaryTransformer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASDictionaryTransformer.m; path = Framework/MASDictionaryTransformer.m; sourceTree = "<group>"; };
-		93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9775F916524923D2392B56450009DFB7 /* MASShortcutBinder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutBinder.h; path = Framework/MASShortcutBinder.h; sourceTree = "<group>"; };
-		9B3E9B40B057B9FEE6019C779F14C5A8 /* MASShortcutView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutView.m; path = Framework/MASShortcutView.m; sourceTree = "<group>"; };
-		9F2035E0B6B08D4683931B31919D5194 /* MASShortcut-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MASShortcut-dummy.m"; sourceTree = "<group>"; };
-		A3F9A54527969DF998A02A8AF3605D68 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Carbon.framework; sourceTree = DEVELOPER_DIR; };
-		A9C4628298B582F17383E31ED11A5F08 /* zh-Hant.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = "zh-Hant.lproj"; sourceTree = "<group>"; };
-		AE5DB4DDB406BC3996FAD4E88A7314E0 /* Pods-FastFinder-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FastFinder-dummy.m"; sourceTree = "<group>"; };
-		B4F45EF1CC04352F093E8BF2B47F48B1 /* nl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = nl.lproj; sourceTree = "<group>"; };
-		BA53FE178C20D7B44CF09D6CE340DB43 /* MASShortcut.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcut.m; path = Framework/MASShortcut.m; sourceTree = "<group>"; };
-		BC5C51BB4780191957F415BC673514BE /* it.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = it.lproj; sourceTree = "<group>"; };
-		BC6E28893186CA3688715CA60BFC32E0 /* MASHotKey.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASHotKey.h; path = Framework/MASHotKey.h; sourceTree = "<group>"; };
-		BE02EFAA2D73F008DB493AF9CA45BD67 /* Pods-FastFinder.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FastFinder.release.xcconfig"; sourceTree = "<group>"; };
-		BE890D74FF5505CA2C7D20BDC9D0402A /* MASShortcutValidator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutValidator.h; path = Framework/MASShortcutValidator.h; sourceTree = "<group>"; };
-		C9A948480CC4094D7FD4DB1934F308DF /* MASShortcut-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MASShortcut-prefix.pch"; sourceTree = "<group>"; };
-		CA5C2484673E6954903EEDF333085965 /* MASShortcutValidator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutValidator.m; path = Framework/MASShortcutValidator.m; sourceTree = "<group>"; };
-		DE4C4392648ABA77AB7CAD7684225D75 /* libPods-FastFinder.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-FastFinder.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EFDE7A909E6986B29687C1E0DEFF2C69 /* pl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = pl.lproj; sourceTree = "<group>"; };
-		FC87DC0EA27BB8249F80FAE5FC10020C /* MASShortcutMonitor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutMonitor.h; path = Framework/MASShortcutMonitor.h; sourceTree = "<group>"; };
-		FD619B73B50911A58B096529F52A50A7 /* MASShortcutView+Bindings.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MASShortcutView+Bindings.m"; path = "Framework/MASShortcutView+Bindings.m"; sourceTree = "<group>"; };
-		FD95351169AD17DCD8AE7D859C1D6BC1 /* ja.lproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ja.lproj; sourceTree = "<group>"; };
+		01D1B7683114596CF14B5E13BFC8AF42 /* pl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = pl.lproj; path = Resources/pl.lproj; sourceTree = "<group>"; };
+		0C9E3F82895826EC3429F4127689ECE5 /* MASShortcut.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcut.h; path = Framework/Model/MASShortcut.h; sourceTree = "<group>"; };
+		0EC7FFD79DC120E3000F1716F33CEFE6 /* ResourceBundle-MASShortcut-MASShortcut-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MASShortcut-MASShortcut-Info.plist"; sourceTree = "<group>"; };
+		0F3ED0959BD1F8AACE378255540F5A7C /* MASShortcutMonitor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutMonitor.m; path = Framework/Monitoring/MASShortcutMonitor.m; sourceTree = "<group>"; };
+		10B1F2D477FACB5612AE8F8D334BD56A /* MASShortcutValidator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutValidator.m; path = Framework/Model/MASShortcutValidator.m; sourceTree = "<group>"; };
+		1343BAE7A185201528A0967C6C99A1D2 /* zh-Hans.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "zh-Hans.lproj"; path = "Resources/zh-Hans.lproj"; sourceTree = "<group>"; };
+		147F5865791F81A6ED8BADBFBD1D73F7 /* MASShortcut-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MASShortcut-dummy.m"; sourceTree = "<group>"; };
+		14EA2A9B459ECEEA775431DA3EB2A5D4 /* MASShortcutView+Bindings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MASShortcutView+Bindings.h"; path = "Framework/UI/MASShortcutView+Bindings.h"; sourceTree = "<group>"; };
+		17452345A28BB50A9700ABA320748682 /* MASShortcutView+Bindings.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MASShortcutView+Bindings.m"; path = "Framework/UI/MASShortcutView+Bindings.m"; sourceTree = "<group>"; };
+		19BFB42BB497ABDB4FF36FF9CB713D18 /* MASShortcut.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcut.m; path = Framework/Model/MASShortcut.m; sourceTree = "<group>"; };
+		21B105E18694A882B57DD4BD3A6F6256 /* MASDictionaryTransformer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASDictionaryTransformer.h; path = "Framework/User Defaults Storage/MASDictionaryTransformer.h"; sourceTree = "<group>"; };
+		230F8208BE63C052A548A7D41A1158B2 /* MASShortcut-MASShortcut */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MASShortcut-MASShortcut"; path = MASShortcut.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		26A8810424438A12E7ADBFB3E068C658 /* MASShortcut */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = MASShortcut; path = libMASShortcut.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		26E16BB49FDEF4D60B1D40AE59379E1E /* Pods-FastFinder-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-FastFinder-resources.sh"; sourceTree = "<group>"; };
+		26F080F04A037AE38357E6C88D178EB9 /* ja.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ja.lproj; path = Resources/ja.lproj; sourceTree = "<group>"; };
+		360118312D79F99A3E075995B4ED34FB /* MASShortcutValidator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutValidator.h; path = Framework/Model/MASShortcutValidator.h; sourceTree = "<group>"; };
+		3648F54739C736967F214E4F8E7181A1 /* zh-Hant.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "zh-Hant.lproj"; path = "Resources/zh-Hant.lproj"; sourceTree = "<group>"; };
+		3D3EBAA33BB1F58BAB1BFD58DC5E9A9C /* Pods-FastFinder-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FastFinder-acknowledgements.plist"; sourceTree = "<group>"; };
+		40FEE2C5048FB9CDD62513583F3A1B50 /* cs.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = cs.lproj; path = Resources/cs.lproj; sourceTree = "<group>"; };
+		4A54200F9C6C37A12D6C75103C3D4F32 /* MASShortcut.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MASShortcut.debug.xcconfig; sourceTree = "<group>"; };
+		4F3DC3ACD007B9DA1DBC4FD09A6264A3 /* Pods-FastFinder.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FastFinder.release.xcconfig"; sourceTree = "<group>"; };
+		52C9CB2142D6669892AA57B9E88277BD /* MASLocalization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASLocalization.m; path = Framework/UI/MASLocalization.m; sourceTree = "<group>"; };
+		53F25B3236FD6677722479D211639CFF /* Shortcut.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Shortcut.h; path = Framework/Shortcut.h; sourceTree = "<group>"; };
+		5E2080878F5B182D9A63B59A1E6E4A92 /* es.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = es.lproj; path = Resources/es.lproj; sourceTree = "<group>"; };
+		6357F6ED354581F893A66B744859B1D7 /* Pods-FastFinder.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FastFinder.debug.xcconfig"; sourceTree = "<group>"; };
+		638590A5D01083FEEC78366EA696572C /* sv.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = sv.lproj; path = Resources/sv.lproj; sourceTree = "<group>"; };
+		684D0B87C965EFB3B88214A3281DC7B0 /* en.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = en.lproj; path = Resources/en.lproj; sourceTree = "<group>"; };
+		694B376527919DDDDCD7AD0D49CD9BC4 /* MASShortcut-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MASShortcut-prefix.pch"; sourceTree = "<group>"; };
+		6C74077E40F2747109AF16DBB99AF856 /* Pods-FastFinder-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FastFinder-acknowledgements.markdown"; sourceTree = "<group>"; };
+		6C8A0B61D7814444F493C7682E2904C3 /* MASShortcutMonitor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutMonitor.h; path = Framework/Monitoring/MASShortcutMonitor.h; sourceTree = "<group>"; };
+		6C9F74EF282350C7227DD9FC0EED2D2C /* MASShortcutBinder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutBinder.m; path = "Framework/User Defaults Storage/MASShortcutBinder.m"; sourceTree = "<group>"; };
+		6F26998CCBE2F320978592A66740A7F1 /* pt.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = pt.lproj; path = Resources/pt.lproj; sourceTree = "<group>"; };
+		737EACF99303C1DF6A9A11796A23DE58 /* MASKeyMasks.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASKeyMasks.h; path = Framework/Model/MASKeyMasks.h; sourceTree = "<group>"; };
+		7429607BBE4A8B44C3BEE16C68E83C57 /* nl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = nl.lproj; path = Resources/nl.lproj; sourceTree = "<group>"; };
+		75EA81ADDA17538C8CB4BD989BA6AA99 /* MASHotKey.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASHotKey.m; path = Framework/Monitoring/MASHotKey.m; sourceTree = "<group>"; };
+		75F7A46177DBAF2DBC9D60B21C29140A /* MASKeyCodes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASKeyCodes.h; path = Framework/Model/MASKeyCodes.h; sourceTree = "<group>"; };
+		7676C3B26A9B86E37AA50EC138436F9B /* MASDictionaryTransformer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASDictionaryTransformer.m; path = "Framework/User Defaults Storage/MASDictionaryTransformer.m"; sourceTree = "<group>"; };
+		835282D46C66C64979B6F82296B7A8BA /* MASHotKey.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASHotKey.h; path = Framework/Monitoring/MASHotKey.h; sourceTree = "<group>"; };
+		89BD197A25E32CA32673CB8D0FA69BCF /* ru.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ru.lproj; path = Resources/ru.lproj; sourceTree = "<group>"; };
+		90964912F814E0D95633F971225EC84E /* MASShortcutView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutView.h; path = Framework/UI/MASShortcutView.h; sourceTree = "<group>"; };
+		955F32CC0D1BE746FBAC822714263028 /* Pods-FastFinder-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FastFinder-dummy.m"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		AA51466318F762D297DFBA4B6705DBA4 /* it.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = it.lproj; path = Resources/it.lproj; sourceTree = "<group>"; };
+		B1A89F1B8004D3A0D3BF1084EF0BE4DE /* MASLocalization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASLocalization.h; path = Framework/UI/MASLocalization.h; sourceTree = "<group>"; };
+		BDC17F0A62A0655A4870C9D71DD3A863 /* MASShortcut.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MASShortcut.release.xcconfig; sourceTree = "<group>"; };
+		C3FCB12A3AB589F42A49E962B929A850 /* fr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = fr.lproj; path = Resources/fr.lproj; sourceTree = "<group>"; };
+		C445A6DD71289997F76F58B45D8E55A7 /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = de.lproj; path = Resources/de.lproj; sourceTree = "<group>"; };
+		D0711E0C0AC861BFC13346BB0AAFF493 /* ko.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ko.lproj; path = Resources/ko.lproj; sourceTree = "<group>"; };
+		D28BC79EDAC10F30CEF04A23922B010A /* MASShortcutBinder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASShortcutBinder.h; path = "Framework/User Defaults Storage/MASShortcutBinder.h"; sourceTree = "<group>"; };
+		E1801E838AEBFE61A52D080C75569DED /* Pods-FastFinder */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-FastFinder"; path = "libPods-FastFinder.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EADDE186FB750383E712627BF2F89678 /* MASShortcutView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASShortcutView.m; path = Framework/UI/MASShortcutView.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		05DDCE8C3DB0BAA743A14D127055D135 /* Frameworks */ = {
+		12B80B20D6636994508DD20BD064E5F2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C69E7BE47B3D1AB28CC569CA583B594E /* Frameworks */ = {
+		C7971ED33E92CEB26079D3ED792A964A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C8C377A5744DA7A5A0DA48FA84F441C5 /* AppKit.framework in Frameworks */,
-				13402CE5F4735541F39FB2BF3EF1FCE4 /* Carbon.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FE8987C9EAE1B35EB04547D9F2AD9A93 /* Frameworks */ = {
+		D21A8923B4A20385EBF354FA434E8D87 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -145,330 +143,350 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0534D60C4B067D495F2A48C258B85D05 /* OS X */ = {
+		0CB8EC66310BD3EAC448C178478C33A1 /* Pods-FastFinder */ = {
 			isa = PBXGroup;
 			children = (
-				78F9F8E649E49E4C70E42BE6425BF7C3 /* AppKit.framework */,
-				A3F9A54527969DF998A02A8AF3605D68 /* Carbon.framework */,
-			);
-			name = "OS X";
-			sourceTree = "<group>";
-		};
-		06C51AFA667022B0CEC37469D5C68DD9 /* Targets Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				E20C4965BA84EDCA25ECA6DCA5466E0B /* Pods-FastFinder */,
-			);
-			name = "Targets Support Files";
-			sourceTree = "<group>";
-		};
-		541A7140BFE2A0B48AAC731F66227635 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				797C0AD5D8B550A4645957AE2CBB4943 /* libMASShortcut.a */,
-				DE4C4392648ABA77AB7CAD7684225D75 /* libPods-FastFinder.a */,
-				1626FBD3250AAEEC0AFCA90FCA5E4E52 /* MASShortcut.bundle */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		7DB346D0F39D3F0E887471402A8071AB = {
-			isa = PBXGroup;
-			children = (
-				93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */,
-				D648CE86F139C7CCFD55D5B8A03BE74B /* Frameworks */,
-				DD0B7A53801E1BE1901C3DF3EFE653E5 /* Pods */,
-				541A7140BFE2A0B48AAC731F66227635 /* Products */,
-				06C51AFA667022B0CEC37469D5C68DD9 /* Targets Support Files */,
-			);
-			sourceTree = "<group>";
-		};
-		86C7852825D60E928A0CFA79CBCEFD72 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				4ABF22BA082314E781B0AA36E9E238C4 /* MASShortcut.xcconfig */,
-				9F2035E0B6B08D4683931B31919D5194 /* MASShortcut-dummy.m */,
-				C9A948480CC4094D7FD4DB1934F308DF /* MASShortcut-prefix.pch */,
-				5BAF377C4E8EF2A53E3ACA62B79CD7E7 /* ResourceBundle-MASShortcut-Info.plist */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/MASShortcut";
-			sourceTree = "<group>";
-		};
-		9001976D922754630998DED442D7BE6D /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				8C406EEFC562A5DDF90E7181CB08331B /* cs.lproj */,
-				19DD9FCBCB8B9347A5BE1D983DEE6192 /* de.lproj */,
-				2404E18B631A74AD670CE1609A7080BF /* en.lproj */,
-				857F9CF0E370084DD45F7EE72F210D08 /* es.lproj */,
-				038D200C5F73B8EFF0A93DF4E6E1BD90 /* fr.lproj */,
-				BC5C51BB4780191957F415BC673514BE /* it.lproj */,
-				FD95351169AD17DCD8AE7D859C1D6BC1 /* ja.lproj */,
-				66963E9C1F04B976EC0D1830456B912C /* ko.lproj */,
-				B4F45EF1CC04352F093E8BF2B47F48B1 /* nl.lproj */,
-				EFDE7A909E6986B29687C1E0DEFF2C69 /* pl.lproj */,
-				605EBDBCA1616C656042B471811F6C71 /* ru.lproj */,
-				262F9C963F67BB43B77AEBFCCACE7C2E /* zh-Hans.lproj */,
-				A9C4628298B582F17383E31ED11A5F08 /* zh-Hant.lproj */,
-			);
-			name = Resources;
-			sourceTree = "<group>";
-		};
-		9A4A1752687DE09C8DBF2479B5B1D8F3 /* MASShortcut */ = {
-			isa = PBXGroup;
-			children = (
-				2414CC14D6996F009EBA016B98439675 /* MASDictionaryTransformer.h */,
-				8ED853B9DF49E5C90CCA069BB3F2B43B /* MASDictionaryTransformer.m */,
-				BC6E28893186CA3688715CA60BFC32E0 /* MASHotKey.h */,
-				55A11AB5D416530A484DAD1F97D9E010 /* MASHotKey.m */,
-				8A7023C612FF3F139AE89D62A61C7A13 /* MASKeyCodes.h */,
-				819F2EB6B7FFAB4121876D2654ACD028 /* MASKeyMasks.h */,
-				6247799F171A0B65576998B4116F1F4E /* MASLocalization.h */,
-				2EAD18341A993AF2033A3FB2D21AA783 /* MASLocalization.m */,
-				4EA5D3E1505005EA05EF0615090F48F8 /* MASShortcut.h */,
-				BA53FE178C20D7B44CF09D6CE340DB43 /* MASShortcut.m */,
-				9775F916524923D2392B56450009DFB7 /* MASShortcutBinder.h */,
-				36695E6AC45B850D887F4F00D8CE1EE9 /* MASShortcutBinder.m */,
-				FC87DC0EA27BB8249F80FAE5FC10020C /* MASShortcutMonitor.h */,
-				71170E4E2771D185598BE05475B68E69 /* MASShortcutMonitor.m */,
-				BE890D74FF5505CA2C7D20BDC9D0402A /* MASShortcutValidator.h */,
-				CA5C2484673E6954903EEDF333085965 /* MASShortcutValidator.m */,
-				20E469613DEEF5698CC2E0658385B3A7 /* MASShortcutView.h */,
-				9B3E9B40B057B9FEE6019C779F14C5A8 /* MASShortcutView.m */,
-				8AD57029FEF1D175476848C76ACD611D /* MASShortcutView+Bindings.h */,
-				FD619B73B50911A58B096529F52A50A7 /* MASShortcutView+Bindings.m */,
-				7431A6D435BC007D466649E2A7BAC1A9 /* Shortcut.h */,
-				9001976D922754630998DED442D7BE6D /* Resources */,
-				86C7852825D60E928A0CFA79CBCEFD72 /* Support Files */,
-			);
-			path = MASShortcut;
-			sourceTree = "<group>";
-		};
-		D648CE86F139C7CCFD55D5B8A03BE74B /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				0534D60C4B067D495F2A48C258B85D05 /* OS X */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		DD0B7A53801E1BE1901C3DF3EFE653E5 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				9A4A1752687DE09C8DBF2479B5B1D8F3 /* MASShortcut */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		E20C4965BA84EDCA25ECA6DCA5466E0B /* Pods-FastFinder */ = {
-			isa = PBXGroup;
-			children = (
-				0B4C3144C787D9870430F5A88E7B57FA /* Pods-FastFinder-acknowledgements.markdown */,
-				71EBFE5A51107E920D5E152921C7E26D /* Pods-FastFinder-acknowledgements.plist */,
-				AE5DB4DDB406BC3996FAD4E88A7314E0 /* Pods-FastFinder-dummy.m */,
-				44FC67685D83C63CF4C6C0D9943449E5 /* Pods-FastFinder-frameworks.sh */,
-				601BFADECE1581A6040845DF4CED4799 /* Pods-FastFinder-resources.sh */,
-				0642A37BB9157A1368182CC268C84B48 /* Pods-FastFinder.debug.xcconfig */,
-				BE02EFAA2D73F008DB493AF9CA45BD67 /* Pods-FastFinder.release.xcconfig */,
+				6C74077E40F2747109AF16DBB99AF856 /* Pods-FastFinder-acknowledgements.markdown */,
+				3D3EBAA33BB1F58BAB1BFD58DC5E9A9C /* Pods-FastFinder-acknowledgements.plist */,
+				955F32CC0D1BE746FBAC822714263028 /* Pods-FastFinder-dummy.m */,
+				26E16BB49FDEF4D60B1D40AE59379E1E /* Pods-FastFinder-resources.sh */,
+				6357F6ED354581F893A66B744859B1D7 /* Pods-FastFinder.debug.xcconfig */,
+				4F3DC3ACD007B9DA1DBC4FD09A6264A3 /* Pods-FastFinder.release.xcconfig */,
 			);
 			name = "Pods-FastFinder";
 			path = "Target Support Files/Pods-FastFinder";
 			sourceTree = "<group>";
 		};
+		2BA4AAE4DD08AD03F47674901B8D829D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				40FEE2C5048FB9CDD62513583F3A1B50 /* cs.lproj */,
+				C445A6DD71289997F76F58B45D8E55A7 /* de.lproj */,
+				684D0B87C965EFB3B88214A3281DC7B0 /* en.lproj */,
+				5E2080878F5B182D9A63B59A1E6E4A92 /* es.lproj */,
+				C3FCB12A3AB589F42A49E962B929A850 /* fr.lproj */,
+				AA51466318F762D297DFBA4B6705DBA4 /* it.lproj */,
+				26F080F04A037AE38357E6C88D178EB9 /* ja.lproj */,
+				D0711E0C0AC861BFC13346BB0AAFF493 /* ko.lproj */,
+				7429607BBE4A8B44C3BEE16C68E83C57 /* nl.lproj */,
+				01D1B7683114596CF14B5E13BFC8AF42 /* pl.lproj */,
+				6F26998CCBE2F320978592A66740A7F1 /* pt.lproj */,
+				89BD197A25E32CA32673CB8D0FA69BCF /* ru.lproj */,
+				638590A5D01083FEEC78366EA696572C /* sv.lproj */,
+				1343BAE7A185201528A0967C6C99A1D2 /* zh-Hans.lproj */,
+				3648F54739C736967F214E4F8E7181A1 /* zh-Hant.lproj */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		4403B5C7B0127E9A152A3AFF40736E5C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				26A8810424438A12E7ADBFB3E068C658 /* MASShortcut */,
+				230F8208BE63C052A548A7D41A1158B2 /* MASShortcut-MASShortcut */,
+				E1801E838AEBFE61A52D080C75569DED /* Pods-FastFinder */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4716FA952D45E089DF374A1755F621DC /* MASShortcut */ = {
+			isa = PBXGroup;
+			children = (
+				21B105E18694A882B57DD4BD3A6F6256 /* MASDictionaryTransformer.h */,
+				7676C3B26A9B86E37AA50EC138436F9B /* MASDictionaryTransformer.m */,
+				835282D46C66C64979B6F82296B7A8BA /* MASHotKey.h */,
+				75EA81ADDA17538C8CB4BD989BA6AA99 /* MASHotKey.m */,
+				75F7A46177DBAF2DBC9D60B21C29140A /* MASKeyCodes.h */,
+				737EACF99303C1DF6A9A11796A23DE58 /* MASKeyMasks.h */,
+				B1A89F1B8004D3A0D3BF1084EF0BE4DE /* MASLocalization.h */,
+				52C9CB2142D6669892AA57B9E88277BD /* MASLocalization.m */,
+				0C9E3F82895826EC3429F4127689ECE5 /* MASShortcut.h */,
+				19BFB42BB497ABDB4FF36FF9CB713D18 /* MASShortcut.m */,
+				D28BC79EDAC10F30CEF04A23922B010A /* MASShortcutBinder.h */,
+				6C9F74EF282350C7227DD9FC0EED2D2C /* MASShortcutBinder.m */,
+				6C8A0B61D7814444F493C7682E2904C3 /* MASShortcutMonitor.h */,
+				0F3ED0959BD1F8AACE378255540F5A7C /* MASShortcutMonitor.m */,
+				360118312D79F99A3E075995B4ED34FB /* MASShortcutValidator.h */,
+				10B1F2D477FACB5612AE8F8D334BD56A /* MASShortcutValidator.m */,
+				90964912F814E0D95633F971225EC84E /* MASShortcutView.h */,
+				EADDE186FB750383E712627BF2F89678 /* MASShortcutView.m */,
+				14EA2A9B459ECEEA775431DA3EB2A5D4 /* MASShortcutView+Bindings.h */,
+				17452345A28BB50A9700ABA320748682 /* MASShortcutView+Bindings.m */,
+				53F25B3236FD6677722479D211639CFF /* Shortcut.h */,
+				2BA4AAE4DD08AD03F47674901B8D829D /* Resources */,
+				C4A38B8E0D4E86E2EA3FFADFF2148CE5 /* Support Files */,
+			);
+			name = MASShortcut;
+			path = MASShortcut;
+			sourceTree = "<group>";
+		};
+		C42BAB09A2624AB9204EDAE8F0C139FB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4716FA952D45E089DF374A1755F621DC /* MASShortcut */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		C4A38B8E0D4E86E2EA3FFADFF2148CE5 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				147F5865791F81A6ED8BADBFBD1D73F7 /* MASShortcut-dummy.m */,
+				694B376527919DDDDCD7AD0D49CD9BC4 /* MASShortcut-prefix.pch */,
+				4A54200F9C6C37A12D6C75103C3D4F32 /* MASShortcut.debug.xcconfig */,
+				BDC17F0A62A0655A4870C9D71DD3A863 /* MASShortcut.release.xcconfig */,
+				0EC7FFD79DC120E3000F1716F33CEFE6 /* ResourceBundle-MASShortcut-MASShortcut-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MASShortcut";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				C42BAB09A2624AB9204EDAE8F0C139FB /* Pods */,
+				4403B5C7B0127E9A152A3AFF40736E5C /* Products */,
+				D3721B103ABF9FA70771F09978A230B7 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D3721B103ABF9FA70771F09978A230B7 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0CB8EC66310BD3EAC448C178478C33A1 /* Pods-FastFinder */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		2235F1BB54A315B2328D987F055087E5 /* Headers */ = {
+		095EEE6D84D75D9A3B062FEA49527D15 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				69F176A2296A434FF4FF4F86EE603F2C /* MASDictionaryTransformer.h in Headers */,
-				2CD33FDD1B07C35C9E72AE82BE6D8C42 /* MASHotKey.h in Headers */,
-				1B3D3715020EEC303D74B0293584A4DD /* MASKeyCodes.h in Headers */,
-				F0C25D775D99667DED2B817A782C6867 /* MASKeyMasks.h in Headers */,
-				AF30591E791B5E936636F3BF5DB79B41 /* MASLocalization.h in Headers */,
-				268CC61CBFD6053E383C0B1BF928E3CE /* MASShortcut.h in Headers */,
-				CE654E54F27A23BB37809D1EA42D8C42 /* MASShortcutBinder.h in Headers */,
-				B602B7BA490A10CD4287F0A4CCF41AF5 /* MASShortcutMonitor.h in Headers */,
-				C56D6E6F8CBB5E0806AC0D3AA1D2E455 /* MASShortcutValidator.h in Headers */,
-				AED82647D054C4AC5D4CF51A61B9FC3C /* MASShortcutView+Bindings.h in Headers */,
-				3B2A8DCFD65FCBA176649604F70AF669 /* MASShortcutView.h in Headers */,
-				3F221170CCAFC0316D903185BC7B1A8D /* Shortcut.h in Headers */,
+				492D129D72EC05FEFDAC9D1BEABE6CB9 /* MASDictionaryTransformer.h in Headers */,
+				B08C5230D635DD8D5F1F3C3157A77391 /* MASHotKey.h in Headers */,
+				A56F507131B5D2FF78B1AAA19A84D841 /* MASKeyCodes.h in Headers */,
+				D15AE3065B7126EBCC6267D890E4F9BD /* MASKeyMasks.h in Headers */,
+				1307F575076C13B3794D807B5C5D4EBF /* MASLocalization.h in Headers */,
+				303BE4FD8ABCC09C2704DC61ADD26D2E /* MASShortcut.h in Headers */,
+				A9129F698663FFE73D0D2B8E70359DEB /* MASShortcutBinder.h in Headers */,
+				7C4312EE2DEA9E271222C1AD3E0C4081 /* MASShortcutMonitor.h in Headers */,
+				5ACD5F15A61D6C78D4D90ACB5AC3901F /* MASShortcutValidator.h in Headers */,
+				4C37101A028A6803F9F1F74D9AD0F9AD /* MASShortcutView.h in Headers */,
+				1C8F31F07D1B3492400F82467C3BA957 /* MASShortcutView+Bindings.h in Headers */,
+				3ACFF2A4DE6C877374C5BB069B5BE06F /* Shortcut.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0A39F53CEE213B1B406096837F0E197 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		338638B5C7A527690EBDED0637756896 /* MASShortcut */ = {
+		2B2B481A164695722839BD581D442457 /* MASShortcut */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = FB4514F82BB29AA2EE020DF8382FC328 /* Build configuration list for PBXNativeTarget "MASShortcut" */;
+			buildConfigurationList = 6F75C3F92FC115BE68931A149AD24439 /* Build configuration list for PBXNativeTarget "MASShortcut" */;
 			buildPhases = (
-				20B0E587918895C7CBBCA272B7E161E1 /* Sources */,
-				C69E7BE47B3D1AB28CC569CA583B594E /* Frameworks */,
-				2235F1BB54A315B2328D987F055087E5 /* Headers */,
+				095EEE6D84D75D9A3B062FEA49527D15 /* Headers */,
+				CAE39CD274C60B653EDEB831DD4327A2 /* Sources */,
+				12B80B20D6636994508DD20BD064E5F2 /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				6367057CB343E5C7867DABB9C242A904 /* PBXTargetDependency */,
+				FA16AA0B4C1EE29E80A56A91E3524661 /* PBXTargetDependency */,
 			);
 			name = MASShortcut;
 			productName = MASShortcut;
-			productReference = 797C0AD5D8B550A4645957AE2CBB4943 /* libMASShortcut.a */;
+			productReference = 26A8810424438A12E7ADBFB3E068C658 /* MASShortcut */;
 			productType = "com.apple.product-type.library.static";
 		};
-		A4916AB271C774478300388C595BFA79 /* Pods-FastFinder */ = {
+		73C37A16ECCEAD845651DCDEE95675BE /* MASShortcut-MASShortcut */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6A8A77565027CAE9105D45CF3A6F4C82 /* Build configuration list for PBXNativeTarget "Pods-FastFinder" */;
+			buildConfigurationList = ED8F5669D0B650D4DC3894F7EE608B43 /* Build configuration list for PBXNativeTarget "MASShortcut-MASShortcut" */;
 			buildPhases = (
-				D7492EBBC3A9828C48C2C304CC969101 /* Sources */,
-				05DDCE8C3DB0BAA743A14D127055D135 /* Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				B64477440DE8EBED46C3FF8D808A6811 /* PBXTargetDependency */,
-			);
-			name = "Pods-FastFinder";
-			productName = "Pods-FastFinder";
-			productReference = DE4C4392648ABA77AB7CAD7684225D75 /* libPods-FastFinder.a */;
-			productType = "com.apple.product-type.library.static";
-		};
-		EFDF8760357C7155DC998B07DA47FC7B /* MASShortcut-MASShortcut */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = E2E0786303059F758EB14E47B66740C2 /* Build configuration list for PBXNativeTarget "MASShortcut-MASShortcut" */;
-			buildPhases = (
-				681614A188E4E97B7D8C76656574756A /* Sources */,
-				FE8987C9EAE1B35EB04547D9F2AD9A93 /* Frameworks */,
-				5F6FFC559330CCD7A1103BCFCD9026CD /* Resources */,
+				EFC3E3A67C907F7DE8027E4AEB57E321 /* Sources */,
+				D21A8923B4A20385EBF354FA434E8D87 /* Frameworks */,
+				A6794FA73CB3655629195BB1B2CA45B8 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "MASShortcut-MASShortcut";
-			productName = "MASShortcut-MASShortcut";
-			productReference = 1626FBD3250AAEEC0AFCA90FCA5E4E52 /* MASShortcut.bundle */;
+			productName = MASShortcut;
+			productReference = 230F8208BE63C052A548A7D41A1158B2 /* MASShortcut-MASShortcut */;
 			productType = "com.apple.product-type.bundle";
+		};
+		D27D00D3AF573B75FD9A0F076CE6F589 /* Pods-FastFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D8E243FB673724AB7D42CC12EAE9189 /* Build configuration list for PBXNativeTarget "Pods-FastFinder" */;
+			buildPhases = (
+				B0A39F53CEE213B1B406096837F0E197 /* Headers */,
+				C6F8409710A2758B2F44F5B3A76F2559 /* Sources */,
+				C7971ED33E92CEB26079D3ED792A964A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5FE777E2AC5C98A78C4691D34AFAFB06 /* PBXTargetDependency */,
+			);
+			name = "Pods-FastFinder";
+			productName = "Pods-FastFinder";
+			productReference = E1801E838AEBFE61A52D080C75569DED /* Pods-FastFinder */;
+			productType = "com.apple.product-type.library.static";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		D41D8CD98F00B204E9800998ECF8427E /* Project object */ = {
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 0930;
-				LastUpgradeCheck = 0930;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = 2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */;
-			compatibilityVersion = "Xcode 3.2";
-			developmentRegion = English;
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				English,
+				Base,
+				cs,
+				de,
 				en,
+				es,
+				fr,
+				it,
+				ja,
+				ko,
+				nl,
+				pl,
+				pt,
+				ru,
+				sv,
+				"zh-Hans",
+				"zh-Hant",
 			);
-			mainGroup = 7DB346D0F39D3F0E887471402A8071AB;
-			productRefGroup = 541A7140BFE2A0B48AAC731F66227635 /* Products */;
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4403B5C7B0127E9A152A3AFF40736E5C /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				338638B5C7A527690EBDED0637756896 /* MASShortcut */,
-				EFDF8760357C7155DC998B07DA47FC7B /* MASShortcut-MASShortcut */,
-				A4916AB271C774478300388C595BFA79 /* Pods-FastFinder */,
+				2B2B481A164695722839BD581D442457 /* MASShortcut */,
+				73C37A16ECCEAD845651DCDEE95675BE /* MASShortcut-MASShortcut */,
+				D27D00D3AF573B75FD9A0F076CE6F589 /* Pods-FastFinder */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		5F6FFC559330CCD7A1103BCFCD9026CD /* Resources */ = {
+		A6794FA73CB3655629195BB1B2CA45B8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				809781FEAE146C1B28977048285F9BA9 /* cs.lproj in Resources */,
-				EB8798EAB7847D96CB8B4D74F6A25D0D /* de.lproj in Resources */,
-				AF921FF99D95C00932B3349359C8CCAB /* en.lproj in Resources */,
-				FA51AD0BC963E0B288C215E035599E2E /* es.lproj in Resources */,
-				2675787E42E49AB7CCDACC8000111E55 /* fr.lproj in Resources */,
-				DE887B54C645E0989E90092936F1CE83 /* it.lproj in Resources */,
-				81D7BE786BEEE938AF2ED51F78DEB2CC /* ja.lproj in Resources */,
-				48EF32E518CD86E309436431998B7AF6 /* ko.lproj in Resources */,
-				2DD77B833AF7A5ACFB8C4AA78EC76C5B /* nl.lproj in Resources */,
-				A6C12F9A1B3C34DA6E3FC1B1BF9DF4C5 /* pl.lproj in Resources */,
-				E4322246B716DCD962A02035C28E5484 /* ru.lproj in Resources */,
-				152CEDF82FC412653BB341B22FD6BF36 /* zh-Hans.lproj in Resources */,
-				CE371844FD3F811C7CE1D30EE23A0BCF /* zh-Hant.lproj in Resources */,
+				E61F6E4ED12B3D265F094030260DDCB7 /* cs.lproj in Resources */,
+				8A47B10179DD14D9AFD94F910DD72CC9 /* de.lproj in Resources */,
+				380AFD82FB3886047BCB66BF4C2228B0 /* en.lproj in Resources */,
+				E4FF627D858396CD6CFCFF90DC0333C5 /* es.lproj in Resources */,
+				75F5C3E738A372C11FBB33687C000D57 /* fr.lproj in Resources */,
+				9D96162AE9FDB2860C0C93D5BB611101 /* it.lproj in Resources */,
+				113B5B66000F8A3A0CD82012436E6DE7 /* ja.lproj in Resources */,
+				672D4634D36BDE644F0AD6FC445BF491 /* ko.lproj in Resources */,
+				5FE279655D1BB506FD04BE5E9A3D2599 /* nl.lproj in Resources */,
+				0806A604959755EB72DA9CAD11708B1D /* pl.lproj in Resources */,
+				9855B3E9FD291156C53F9528E097DC5D /* pt.lproj in Resources */,
+				C9587DFCE0C448CF50E55D46F0C95A53 /* ru.lproj in Resources */,
+				6D55ED470F4E61BDCDB2611ED6269377 /* sv.lproj in Resources */,
+				0B980CBBBD4A0B4448DEDF095AC4B907 /* zh-Hans.lproj in Resources */,
+				97F463DA1A18EFF518814C1CE30F6C1C /* zh-Hant.lproj in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		20B0E587918895C7CBBCA272B7E161E1 /* Sources */ = {
+		C6F8409710A2758B2F44F5B3A76F2559 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B4D57F4314795A0E98D8DE0F040AB2C0 /* MASDictionaryTransformer.m in Sources */,
-				7062A40EC94CA50AAD3B13241C1556C7 /* MASHotKey.m in Sources */,
-				15AC280E3D6F155D728A03E45F2993D2 /* MASLocalization.m in Sources */,
-				BE72F322E1440D11B8BEA5EB2A929B8D /* MASShortcut-dummy.m in Sources */,
-				971CA741D07CC1327015E44B80F5A3CA /* MASShortcut.m in Sources */,
-				1E97A6A99687D357B0DDDAF809CAA85B /* MASShortcutBinder.m in Sources */,
-				0A9766D13D7E23B5A385E2EB38332CBD /* MASShortcutMonitor.m in Sources */,
-				CA54D9127C91E419B8EF07C33BD873E6 /* MASShortcutValidator.m in Sources */,
-				910201665F82851DA3E2AA62199F323D /* MASShortcutView+Bindings.m in Sources */,
-				3D0C2E0C33F9EA54337C030240596AD0 /* MASShortcutView.m in Sources */,
+				BE1A99795E6F9FF6694DC72CADDD59C3 /* Pods-FastFinder-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		681614A188E4E97B7D8C76656574756A /* Sources */ = {
+		CAE39CD274C60B653EDEB831DD4327A2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				08719A8C8CC1B48267EBD43F5C9AB837 /* MASDictionaryTransformer.m in Sources */,
+				B5C2053D8E1735FA93C942DDD996DFCF /* MASHotKey.m in Sources */,
+				6FDE97E46A1AF584D19927736EF0D262 /* MASLocalization.m in Sources */,
+				5C82B82AF151F6A9662375B6FBC56CB7 /* MASShortcut.m in Sources */,
+				4F595BCEEF37D01BF19852BC55F11291 /* MASShortcut-dummy.m in Sources */,
+				22F3354FC278006C8AC042F79C76FC89 /* MASShortcutBinder.m in Sources */,
+				7337A875B3386E2D44E001D64B7A8480 /* MASShortcutMonitor.m in Sources */,
+				D561C1042235C19CD76734B8B0E1B3D2 /* MASShortcutValidator.m in Sources */,
+				6BD22056D967EE1BCA2F487E94F193D0 /* MASShortcutView.m in Sources */,
+				11D2D04E7D33D7246A346F29E1808ED8 /* MASShortcutView+Bindings.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D7492EBBC3A9828C48C2C304CC969101 /* Sources */ = {
+		EFC3E3A67C907F7DE8027E4AEB57E321 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F13E91B51DBE2C835B39E8A4FED21E13 /* Pods-FastFinder-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		6367057CB343E5C7867DABB9C242A904 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "MASShortcut-MASShortcut";
-			target = EFDF8760357C7155DC998B07DA47FC7B /* MASShortcut-MASShortcut */;
-			targetProxy = 5642D0E518B3FBA6B61D9C8FBBFC4255 /* PBXContainerItemProxy */;
-		};
-		B64477440DE8EBED46C3FF8D808A6811 /* PBXTargetDependency */ = {
+		5FE777E2AC5C98A78C4691D34AFAFB06 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = MASShortcut;
-			target = 338638B5C7A527690EBDED0637756896 /* MASShortcut */;
-			targetProxy = CEDA0363435B12057C2B515053758D08 /* PBXContainerItemProxy */;
+			target = 2B2B481A164695722839BD581D442457 /* MASShortcut */;
+			targetProxy = 89267825216CAD2156B63878FDA4D815 /* PBXContainerItemProxy */;
+		};
+		FA16AA0B4C1EE29E80A56A91E3524661 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "MASShortcut-MASShortcut";
+			target = 73C37A16ECCEAD845651DCDEE95675BE /* MASShortcut-MASShortcut */;
+			targetProxy = 0B30F28ED7C05088B214A1B6C7745A4B /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		118BCC31F4FFD9F8F5AF175164004AB7 /* Debug */ = {
+		281E996A746C3243B504E575F71A5F19 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0642A37BB9157A1368182CC268C84B48 /* Pods-FastFinder.debug.xcconfig */;
+			baseConfigurationReference = 6357F6ED354581F893A66B744859B1D7 /* Pods-FastFinder.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "-";
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				EXECUTABLE_PREFIX = lib;
 				MACH_O_TYPE = staticlib;
-				MACOSX_DEPLOYMENT_TARGET = 11.5;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
 				PODS_ROOT = "$(SRCROOT)";
@@ -478,10 +496,29 @@
 			};
 			name = Debug;
 		};
-		1C319FE8FEF78C160E1BFEB270E25F16 /* Release */ = {
+		3199581A9BDC0F66193C836D229F68E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4A54200F9C6C37A12D6C75103C3D4F32 /* MASShortcut.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MASShortcut";
+				IBSC_MODULE = MASShortcut;
+				INFOPLIST_FILE = "Target Support Files/MASShortcut/ResourceBundle-MASShortcut-MASShortcut-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				PRODUCT_NAME = MASShortcut;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		930E226C21F64A571D1CB76E18AB1F7D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -504,14 +541,13 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_REQUIRED = NO;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
@@ -528,52 +564,74 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
 			name = Release;
 		};
-		23CF20A115BD26FAA9A5C3D5ACEF2AC3 /* Debug */ = {
+		94053AC0C64505D8B47037A9CC3FEFD4 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4ABF22BA082314E781B0AA36E9E238C4 /* MASShortcut.xcconfig */;
+			baseConfigurationReference = 4F3DC3ACD007B9DA1DBC4FD09A6264A3 /* Pods-FastFinder.release.xcconfig */;
 			buildSettings = {
-				CODE_SIGN_IDENTITY = "-";
-				COMBINE_HIDPI_IMAGES = YES;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MASShortcut";
-				INFOPLIST_FILE = "Target Support Files/MASShortcut/ResourceBundle-MASShortcut-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
-				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				PRODUCT_NAME = MASShortcut;
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXECUTABLE_PREFIX = lib;
+				MACH_O_TYPE = staticlib;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Debug;
-		};
-		6C8C06FDD8E2CAAE425EAA16A172CD96 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4ABF22BA082314E781B0AA36E9E238C4 /* MASShortcut.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "-";
-				COMBINE_HIDPI_IMAGES = YES;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MASShortcut";
-				INFOPLIST_FILE = "Target Support Files/MASShortcut/ResourceBundle-MASShortcut-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
-				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				PRODUCT_NAME = MASShortcut;
-				SDKROOT = macosx;
-				SKIP_INSTALL = YES;
-				WRAPPER_EXTENSION = bundle;
 			};
 			name = Release;
 		};
-		822B7102BBE44F4B911960928BE7992D /* Debug */ = {
+		A71B72127078CDE6DCA31FD751270F9D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4A54200F9C6C37A12D6C75103C3D4F32 /* MASShortcut.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				EXECUTABLE_PREFIX = lib;
+				GCC_PREFIX_HEADER = "Target Support Files/MASShortcut/MASShortcut-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = MASShortcut;
+				PRODUCT_NAME = MASShortcut;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+			};
+			name = Debug;
+		};
+		B71873917D0ED6E1C976C88704C05BF3 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -596,14 +654,13 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_REQUIRED = NO;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -623,30 +680,52 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.14;
-				MTL_ENABLE_DEBUG_INFO = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
 			name = Debug;
 		};
-		86C38C13ED1663D01A7A6E35B0CAB3D4 /* Release */ = {
+		B79B5328FE7187DA9D7B82C50095244C /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4ABF22BA082314E781B0AA36E9E238C4 /* MASShortcut.xcconfig */;
+			baseConfigurationReference = BDC17F0A62A0655A4870C9D71DD3A863 /* MASShortcut.release.xcconfig */;
 			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MASShortcut";
+				IBSC_MODULE = MASShortcut;
+				INFOPLIST_FILE = "Target Support Files/MASShortcut/ResourceBundle-MASShortcut-MASShortcut-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				PRODUCT_NAME = MASShortcut;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		E1ECB504DD86262EE87E40F5673B9F51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BDC17F0A62A0655A4870C9D71DD3A863 /* MASShortcut.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "-";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				EXECUTABLE_PREFIX = lib;
 				GCC_PREFIX_HEADER = "Target Support Files/MASShortcut/MASShortcut-prefix.pch";
-				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = NO;
-				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				OTHER_CFLAGS = "$(inherited) -Wno-deprecated-implementations -Wno-comma -Wno-implicit-retain-self";
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
 				PRIVATE_HEADERS_FOLDER_PATH = "";
@@ -656,97 +735,50 @@
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
 			};
 			name = Release;
-		};
-		B11EC633B556BD3FADA668C322A1C0C7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = BE02EFAA2D73F008DB493AF9CA45BD67 /* Pods-FastFinder.release.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "-";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				EXECUTABLE_PREFIX = lib;
-				MACH_O_TYPE = staticlib;
-				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				SDKROOT = macosx;
-				SKIP_INSTALL = YES;
-			};
-			name = Release;
-		};
-		F03EE1AC8C9528716450419444917CF4 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4ABF22BA082314E781B0AA36E9E238C4 /* MASShortcut.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "-";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				EXECUTABLE_PREFIX = lib;
-				GCC_PREFIX_HEADER = "Target Support Files/MASShortcut/MASShortcut-prefix.pch";
-				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = NO;
-				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				OTHER_CFLAGS = "$(inherited) -Wno-deprecated-implementations -Wno-comma -Wno-implicit-retain-self";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PRIVATE_HEADERS_FOLDER_PATH = "";
-				PRODUCT_MODULE_NAME = MASShortcut;
-				PRODUCT_NAME = MASShortcut;
-				PUBLIC_HEADERS_FOLDER_PATH = "";
-				SDKROOT = macosx;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-			};
-			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */ = {
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				822B7102BBE44F4B911960928BE7992D /* Debug */,
-				1C319FE8FEF78C160E1BFEB270E25F16 /* Release */,
+				B71873917D0ED6E1C976C88704C05BF3 /* Debug */,
+				930E226C21F64A571D1CB76E18AB1F7D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6A8A77565027CAE9105D45CF3A6F4C82 /* Build configuration list for PBXNativeTarget "Pods-FastFinder" */ = {
+		4D8E243FB673724AB7D42CC12EAE9189 /* Build configuration list for PBXNativeTarget "Pods-FastFinder" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				118BCC31F4FFD9F8F5AF175164004AB7 /* Debug */,
-				B11EC633B556BD3FADA668C322A1C0C7 /* Release */,
+				281E996A746C3243B504E575F71A5F19 /* Debug */,
+				94053AC0C64505D8B47037A9CC3FEFD4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E2E0786303059F758EB14E47B66740C2 /* Build configuration list for PBXNativeTarget "MASShortcut-MASShortcut" */ = {
+		6F75C3F92FC115BE68931A149AD24439 /* Build configuration list for PBXNativeTarget "MASShortcut" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				23CF20A115BD26FAA9A5C3D5ACEF2AC3 /* Debug */,
-				6C8C06FDD8E2CAAE425EAA16A172CD96 /* Release */,
+				A71B72127078CDE6DCA31FD751270F9D /* Debug */,
+				E1ECB504DD86262EE87E40F5673B9F51 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FB4514F82BB29AA2EE020DF8382FC328 /* Build configuration list for PBXNativeTarget "MASShortcut" */ = {
+		ED8F5669D0B650D4DC3894F7EE608B43 /* Build configuration list for PBXNativeTarget "MASShortcut-MASShortcut" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F03EE1AC8C9528716450419444917CF4 /* Debug */,
-				86C38C13ED1663D01A7A6E35B0CAB3D4 /* Release */,
+				3199581A9BDC0F66193C836D229F68E9 /* Debug */,
+				B79B5328FE7187DA9D7B82C50095244C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 }

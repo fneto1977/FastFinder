@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASShortcutValidator.h
+../../../MASShortcut/Framework/Model/MASShortcutValidator.h

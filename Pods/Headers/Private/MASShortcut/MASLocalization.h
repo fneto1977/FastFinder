@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASLocalization.h
+../../../MASShortcut/Framework/UI/MASLocalization.h

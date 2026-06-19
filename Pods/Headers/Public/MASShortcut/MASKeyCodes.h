@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASKeyCodes.h
+../../../MASShortcut/Framework/Model/MASKeyCodes.h

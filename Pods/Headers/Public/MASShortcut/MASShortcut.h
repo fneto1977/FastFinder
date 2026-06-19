@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASShortcut.h
+../../../MASShortcut/Framework/Model/MASShortcut.h

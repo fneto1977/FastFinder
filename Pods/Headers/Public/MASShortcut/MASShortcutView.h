@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASShortcutView.h
+../../../MASShortcut/Framework/UI/MASShortcutView.h

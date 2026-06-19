@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASHotKey.h
+../../../MASShortcut/Framework/Monitoring/MASHotKey.h

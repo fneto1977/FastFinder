@@ -1,1 +1,1 @@
-../../../MASShortcut/Framework/MASShortcutBinder.h
+../../../MASShortcut/Framework/User Defaults Storage/MASShortcutBinder.h
