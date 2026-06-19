@@ -1,0 +1,381 @@
+
+Showing All Issues
+
+Build target MASShortcut of project Pods with configuration Debug
+
+CompileC /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView.o /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MASShortcut' from project 'Pods')
+    cd /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods
+    
+    Using response file: /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/franciscoandre/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.5-25F70-e082c4a02f00227109f4ed75e425c832.sdkstatcache -target arm64-apple-macos11.5 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/franciscoandre/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Index.noindex/DataStore @/Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -DOS_OBJECT_USE_OBJC\=0 -include /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/Target\ Support\ Files/MASShortcut/MASShortcut-prefix.pch -MMD -MT dependencies -MF /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView.d --serialize-diagnostics /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView.dia -c /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m -o /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView.o -index-unit-output-path /Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView.o
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:58:32: warning: 'NSPushOnPushOffButton' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+   58 |     _shortcutCell.buttonType = NSPushOnPushOffButton;
+      |                                ^~~~~~~~~~~~~~~~~~~~~
+      |                                NSButtonTypePushOnPushOff
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButtonCell.h:141:27: note: 'NSPushOnPushOffButton' has been explicitly marked deprecated here
+  141 | static const NSButtonType NSPushOnPushOffButton API_DEPRECATED_WITH_REPLACEMENT("NSButtonTypePushOnPushOff", macos(10.0,10.14)) = NSButtonTypePushOnPushOff;
+      |                           ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:98:40: warning: 'NSRoundRectBezelStyle' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+   98 |             _shortcutCell.bezelStyle = NSRoundRectBezelStyle;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~
+      |                                        NSBezelStyleAccessoryBarAction
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButtonCell.h:164:27: note: 'NSRoundRectBezelStyle' has been explicitly marked deprecated here
+  164 | static const NSBezelStyle NSRoundRectBezelStyle API_DEPRECATED_WITH_REPLACEMENT("NSBezelStyleAccessoryBarAction", macos(10.0,10.14)) = NSBezelStyleAccessoryBarAction;
+      |                           ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:102:40: warning: 'NSTexturedRoundedBezelStyle' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  102 |             _shortcutCell.bezelStyle = NSTexturedRoundedBezelStyle;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                        NSBezelStyleToolbar
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButtonCell.h:163:27: note: 'NSTexturedRoundedBezelStyle' has been explicitly marked deprecated here
+  163 | static const NSBezelStyle NSTexturedRoundedBezelStyle API_DEPRECATED_WITH_REPLACEMENT("NSBezelStyleToolbar", macos(10.0,10.14)) = NSBezelStyleToolbar;
+      |                           ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:106:40: warning: 'NSRoundedBezelStyle' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  106 |             _shortcutCell.bezelStyle = NSRoundedBezelStyle;
+      |                                        ^~~~~~~~~~~~~~~~~~~
+      |                                        NSBezelStylePush
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButtonCell.h:155:27: note: 'NSRoundedBezelStyle' has been explicitly marked deprecated here
+  155 | static const NSBezelStyle NSRoundedBezelStyle API_DEPRECATED_WITH_REPLACEMENT("NSBezelStylePush", macos(10.0,10.14)) = NSBezelStylePush;
+      |                           ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:222:74: warning: 'NSRightTextAlignment' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  222 |             [self drawInRect:self.bounds withTitle:buttonTitle alignment:NSRightTextAlignment state:NSOffState];
+      |                                                                          ^~~~~~~~~~~~~~~~~~~~
+      |                                                                          NSTextAlignmentRight
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h:216:30: note: 'NSRightTextAlignment' has been explicitly marked deprecated here
+  216 | static const NSTextAlignment NSRightTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentRight", macos(10.0,10.12))  = NSTextAlignmentRight;
+      |                              ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:222:101: warning: 'NSOffState' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  222 |             [self drawInRect:self.bounds withTitle:buttonTitle alignment:NSRightTextAlignment state:NSOffState];
+      |                                                                                                     ^~~~~~~~~~
+      |                                                                                                     NSControlStateValueOff
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCell.h:354:34: note: 'NSOffState' has been explicitly marked deprecated here
+  354 | static const NSControlStateValue NSOffState API_DEPRECATED_WITH_REPLACEMENT("NSControlStateValueOff", macos(10.0,10.14)) = NSControlStateValueOff;
+      |                                  ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:233:65: warning: 'NSCenterTextAlignment' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  233 |         [self drawInRect:shortcutRect withTitle:title alignment:NSCenterTextAlignment state:self.isRecording ? NSOnState : NSOffState];
+      |                                                                 ^~~~~~~~~~~~~~~~~~~~~
+      |                                                                 NSTextAlignmentCenter
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h:217:30: note: 'NSCenterTextAlignment' has been explicitly marked deprecated here
+  217 | static const NSTextAlignment NSCenterTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentCenter", macos(10.0,10.12))  = NSTextAlignmentCenter;
+      |                              ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:233:112: warning: 'NSOnState' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  233 |         [self drawInRect:shortcutRect withTitle:title alignment:NSCenterTextAlignment state:self.isRecording ? NSOnState : NSOffState];
+      |                                                                                                                ^~~~~~~~~
+      |                                                                                                                NSControlStateValueOn
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCell.h:355:34: note: 'NSOnState' has been explicitly marked deprecated here
+  355 | static const NSControlStateValue NSOnState API_DEPRECATED_WITH_REPLACEMENT("NSControlStateValueOn", macos(10.0,10.14)) = NSControlStateValueOn;
+      |                                  ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:233:124: warning: 'NSOffState' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  233 |         [self drawInRect:shortcutRect withTitle:title alignment:NSCenterTextAlignment state:self.isRecording ? NSOnState : NSOffState];
+      |                                                                                                                            ^~~~~~~~~~
+      |                                                                                                                            NSControlStateValueOff
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCell.h:354:34: note: 'NSOffState' has been explicitly marked deprecated here
+  354 | static const NSControlStateValue NSOffState API_DEPRECATED_WITH_REPLACEMENT("NSControlStateValueOff", macos(10.0,10.14)) = NSControlStateValueOff;
+      |                                  ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:238:110: warning: 'NSRightTextAlignment' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  238 |             [self drawInRect:self.bounds withTitle:NSStringFromMASKeyCode(kMASShortcutGlyphEscape) alignment:NSRightTextAlignment state:NSOffState];
+      |                                                                                                              ^~~~~~~~~~~~~~~~~~~~
+      |                                                                                                              NSTextAlignmentRight
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h:216:30: note: 'NSRightTextAlignment' has been explicitly marked deprecated here
+  216 | static const NSTextAlignment NSRightTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentRight", macos(10.0,10.12))  = NSTextAlignmentRight;
+      |                              ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:238:137: warning: 'NSOffState' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  238 |             [self drawInRect:self.bounds withTitle:NSStringFromMASKeyCode(kMASShortcutGlyphEscape) alignment:NSRightTextAlignment state:NSOffState];
+      |                                                                                                                                         ^~~~~~~~~~
+      |                                                                                                                                         NSControlStateValueOff
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCell.h:354:34: note: 'NSOffState' has been explicitly marked deprecated here
+  354 | static const NSControlStateValue NSOffState API_DEPRECATED_WITH_REPLACEMENT("NSControlStateValueOff", macos(10.0,10.14)) = NSControlStateValueOff;
+      |                                  ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:247:69: warning: 'NSCenterTextAlignment' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  247 |             [self drawInRect:shortcutRect withTitle:title alignment:NSCenterTextAlignment state:NSOnState];
+      |                                                                     ^~~~~~~~~~~~~~~~~~~~~
+      |                                                                     NSTextAlignmentCenter
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h:217:30: note: 'NSCenterTextAlignment' has been explicitly marked deprecated here
+  217 | static const NSTextAlignment NSCenterTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentCenter", macos(10.0,10.12))  = NSTextAlignmentCenter;
+      |                              ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:247:97: warning: 'NSOnState' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  247 |             [self drawInRect:shortcutRect withTitle:title alignment:NSCenterTextAlignment state:NSOnState];
+      |                                                                                                 ^~~~~~~~~
+      |                                                                                                 NSControlStateValueOn
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCell.h:355:34: note: 'NSOnState' has been explicitly marked deprecated here
+  355 | static const NSControlStateValue NSOnState API_DEPRECATED_WITH_REPLACEMENT("NSControlStateValueOn", macos(10.0,10.14)) = NSControlStateValueOn;
+      |                                  ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:252:30: warning: 'NSCenterTextAlignment' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  252 |                    alignment:NSCenterTextAlignment state:NSOffState];
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+      |                              NSTextAlignmentCenter
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h:217:30: note: 'NSCenterTextAlignment' has been explicitly marked deprecated here
+  217 | static const NSTextAlignment NSCenterTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentCenter", macos(10.0,10.12))  = NSTextAlignmentCenter;
+      |                              ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:252:58: warning: 'NSOffState' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  252 |                    alignment:NSCenterTextAlignment state:NSOffState];
+      |                                                          ^~~~~~~~~~
+      |                                                          NSControlStateValueOff
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCell.h:354:34: note: 'NSOffState' has been explicitly marked deprecated here
+  354 | static const NSControlStateValue NSOffState API_DEPRECATED_WITH_REPLACEMENT("NSControlStateValueOff", macos(10.0,10.14)) = NSControlStateValueOff;
+      |                                  ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:367:49: warning: possible misuse of comma operator here [-Wcomma]
+  367 |         [self removeToolTip:_shortcutToolTipTag], _shortcutToolTipTag = 0;
+      |                                                 ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:367:9: note: cast expression to void to silence warning
+  367 |         [self removeToolTip:_shortcutToolTipTag], _shortcutToolTipTag = 0;
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |         (void)(                                 )
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:370:45: warning: possible misuse of comma operator here [-Wcomma]
+  370 |         [self removeToolTip:_hintToolTipTag], _hintToolTipTag = 0;
+      |                                             ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:370:9: note: cast expression to void to silence warning
+  370 |         [self removeToolTip:_hintToolTipTag], _hintToolTipTag = 0;
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |         (void)(                             )
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:381:1: warning: implementing deprecated method [-Wdeprecated-implementations]
+  381 | - (NSString *)view:(NSView *)view stringForToolTip:(NSToolTipTag)tag point:(CGPoint)point userData:(void *)data
+      | ^
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSView.h:406:1: note: method 'view:stringForToolTip:point:userData:' declared here
+  406 | - (NSString *)view:(NSView *)view stringForToolTip:(NSToolTipTag)tag point:(NSPoint)point userData:(nullable void *)data API_DEPRECATED("This is now a method of the NSViewToolTipOwner protocol.", macos(10.0, 11.0));
+      | ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:403:34: warning: 'NSKeyDownMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  403 |         NSEventMask eventMask = (NSKeyDownMask | NSFlagsChangedMask);
+      |                                  ^~~~~~~~~~~~~
+      |                                  NSEventMaskKeyDown
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:148:26: note: 'NSKeyDownMask' has been explicitly marked deprecated here
+  148 | static const NSEventMask NSKeyDownMask                  API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskKeyDown", macos(10.0,10.12)) = NSEventMaskKeyDown;
+      |                          ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:403:50: warning: 'NSFlagsChangedMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  403 |         NSEventMask eventMask = (NSKeyDownMask | NSFlagsChangedMask);
+      |                                                  ^~~~~~~~~~~~~~~~~~
+      |                                                  NSEventMaskFlagsChanged
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:150:26: note: 'NSFlagsChangedMask' has been explicitly marked deprecated here
+  150 | static const NSEventMask NSFlagsChangedMask             API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskFlagsChanged", macos(10.0,10.12)) = NSEventMaskFlagsChanged;
+      |                          ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:428:49: warning: 'NSCommandKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  428 |             else if ((shortcut.modifierFlags == NSCommandKeyMask) && (shortcut.keyCode == kVK_ANSI_W || shortcut.keyCode == kVK_ANSI_Q)) {
+      |                                                 ^~~~~~~~~~~~~~~~
+      |                                                 NSEventModifierFlagCommand
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:185:35: note: 'NSCommandKeyMask' has been explicitly marked deprecated here
+  185 | static const NSEventModifierFlags NSCommandKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagCommand", macos(10.0,10.12)) = NSEventModifierFlagCommand;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:445:48: warning: 'NSCriticalAlertStyle' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  445 |                             alert.alertStyle = NSCriticalAlertStyle;
+      |                                                ^~~~~~~~~~~~~~~~~~~~
+      |                                                NSAlertStyleCritical
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAlert.h:196:27: note: 'NSCriticalAlertStyle' has been explicitly marked deprecated here
+  196 | static const NSAlertStyle NSCriticalAlertStyle API_DEPRECATED_WITH_REPLACEMENT("NSAlertStyleCritical", macos(10.3,10.12)) = NSAlertStyleCritical;
+      |                           ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:435:26: warning: block implicitly retains 'self'; explicitly mention 'self' to indicate this is intended behavior [-Wimplicit-retain-self]
+  435 |                     if ([_shortcutValidator isShortcutValid:shortcut]) {
+      |                          ^
+      |                          self->
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:438:30: warning: block implicitly retains 'self'; explicitly mention 'self' to indicate this is intended behavior [-Wimplicit-retain-self]
+  438 |                         if ([_shortcutValidator isShortcutAlreadyTakenBySystem:shortcut explanation:&explanation]) {
+      |                              ^
+      |                              self->
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:548:1: warning: implementing deprecated method [-Wdeprecated-implementations]
+  548 | - (BOOL)accessibilityIsIgnored
+      | ^
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibility.h:49:1: note: method 'accessibilityIsIgnored' declared here
+   49 | - (BOOL)accessibilityIsIgnored API_DEPRECATED("Use isAccessibilityElement instead", macos(10.1,10.10));
+      | ^
+25 warnings generated.
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:58:32: 'NSPushOnPushOffButton' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:98:40: 'NSRoundRectBezelStyle' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:102:40: 'NSTexturedRoundedBezelStyle' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:106:40: 'NSRoundedBezelStyle' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:222:74: 'NSRightTextAlignment' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:222:101: 'NSOffState' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:233:65: 'NSCenterTextAlignment' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:233:112: 'NSOnState' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:233:124: 'NSOffState' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:238:110: 'NSRightTextAlignment' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:238:137: 'NSOffState' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:247:69: 'NSCenterTextAlignment' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:247:97: 'NSOnState' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:252:30: 'NSCenterTextAlignment' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:252:58: 'NSOffState' is deprecated: first deprecated in macOS 10.14
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:367:49: Possible misuse of comma operator here
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:370:45: Possible misuse of comma operator here
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:381:1: Implementing deprecated method
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:403:34: 'NSKeyDownMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:403:50: 'NSFlagsChangedMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:428:49: 'NSCommandKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:445:48: 'NSCriticalAlertStyle' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:435:26: Block implicitly retains 'self'; explicitly mention 'self' to indicate this is intended behavior
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:438:30: Block implicitly retains 'self'; explicitly mention 'self' to indicate this is intended behavior
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView.m:548:1: Implementing deprecated method
+
+CompileC /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView+Bindings.o /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView+Bindings.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MASShortcut' from project 'Pods')
+    cd /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods
+    
+    Using response file: /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/franciscoandre/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.5-25F70-e082c4a02f00227109f4ed75e425c832.sdkstatcache -target arm64-apple-macos11.5 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/franciscoandre/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Index.noindex/DataStore @/Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -DOS_OBJECT_USE_OBJC\=0 -include /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/Target\ Support\ Files/MASShortcut/MASShortcut-prefix.pch -MMD -MT dependencies -MF /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView+Bindings.d --serialize-diagnostics /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView+Bindings.dia -c /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView+Bindings.m -o /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView+Bindings.o -index-unit-output-path /Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutView+Bindings.o
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView+Bindings.m:47:67: warning: 'NSKeyedUnarchiveFromDataTransformerName' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+   47 |     [self setAssociatedUserDefaultsKey:newKey withTransformerName:NSKeyedUnarchiveFromDataTransformerName];
+      |                                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                   NSSecureUnarchiveFromDataTransformerName
+In module 'Cocoa' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/Target Support Files/MASShortcut/MASShortcut-prefix.pch:2:
+In module 'Foundation' imported from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Cocoa.framework/Headers/Cocoa.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSValueTransformer.h:18:48: note: 'NSKeyedUnarchiveFromDataTransformerName' has been explicitly marked deprecated here
+   18 | FOUNDATION_EXPORT NSValueTransformerName const NSKeyedUnarchiveFromDataTransformerName  API_DEPRECATED_WITH_REPLACEMENT("NSSecureUnarchiveFromDataTransformerName", macos(10.3, 10.14), ios(3.0, 12.0), watchos(2.0, 5.0), tvos(9.0, 12.0));
+      |                                                ^
+1 warning generated.
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutView+Bindings.m:47:67: 'NSKeyedUnarchiveFromDataTransformerName' is deprecated: first deprecated in macOS 10.14
+
+CompileC /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutValidator.o /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MASShortcut' from project 'Pods')
+    cd /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods
+    
+    Using response file: /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/franciscoandre/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.5-25F70-e082c4a02f00227109f4ed75e425c832.sdkstatcache -target arm64-apple-macos11.5 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/franciscoandre/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Index.noindex/DataStore @/Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -DOS_OBJECT_USE_OBJC\=0 -include /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/Target\ Support\ Files/MASShortcut/MASShortcut-prefix.pch -MMD -MT dependencies -MF /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutValidator.d --serialize-diagnostics /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutValidator.dia -c /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m -o /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutValidator.o -index-unit-output-path /Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcutValidator.o
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:34:42: warning: 'NSCommandKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+   34 |     BOOL includesCommand = ((modifiers & NSCommandKeyMask) > 0);
+      |                                          ^~~~~~~~~~~~~~~~
+      |                                          NSEventModifierFlagCommand
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:185:35: note: 'NSCommandKeyMask' has been explicitly marked deprecated here
+  185 | static const NSEventModifierFlags NSCommandKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagCommand", macos(10.0,10.12)) = NSEventModifierFlagCommand;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:35:42: warning: 'NSControlKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+   35 |     BOOL includesControl = ((modifiers & NSControlKeyMask) > 0);
+      |                                          ^~~~~~~~~~~~~~~~
+      |                                          NSEventModifierFlagControl
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:183:35: note: 'NSControlKeyMask' has been explicitly marked deprecated here
+  183 | static const NSEventModifierFlags NSControlKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagControl", macos(10.0,10.12)) = NSEventModifierFlagControl;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:39:41: warning: 'NSAlternateKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+   39 |     BOOL includesOption = ((modifiers & NSAlternateKeyMask) > 0);
+      |                                         ^~~~~~~~~~~~~~~~~~
+      |                                         NSEventModifierFlagOption
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:184:35: note: 'NSAlternateKeyMask' has been explicitly marked deprecated here
+  184 | static const NSEventModifierFlags NSAlternateKeyMask          API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagOption", macos(10.0,10.12)) = NSEventModifierFlagOption;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:67:86: warning: 'NSShiftKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+   67 |             equalFlags = (MASPickCocoaModifiers(menuItem.keyEquivalentModifierMask | NSShiftKeyMask) == flags);
+      |                                                                                      ^~~~~~~~~~~~~~
+      |                                                                                      NSEventModifierFlagShift
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:182:35: note: 'NSShiftKeyMask' has been explicitly marked deprecated here
+  182 | static const NSEventModifierFlags NSShiftKeyMask              API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagShift", macos(10.0,10.12)) = NSEventModifierFlagShift;
+      |                                   ^
+4 warnings generated.
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:34:42: 'NSCommandKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:35:42: 'NSControlKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:39:41: 'NSAlternateKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcutValidator.m:67:86: 'NSShiftKeyMask' is deprecated: first deprecated in macOS 10.12
+
+CompileC /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut.o /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MASShortcut' from project 'Pods')
+    cd /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods
+    
+    Using response file: /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/franciscoandre/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/macosx26.5-25F70-e082c4a02f00227109f4ed75e425c832.sdkstatcache -target arm64-apple-macos11.5 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/franciscoandre/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -index-store-path /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Index.noindex/DataStore @/Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -DOS_OBJECT_USE_OBJC\=0 -include /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/Target\ Support\ Files/MASShortcut/MASShortcut-prefix.pch -MMD -MT dependencies -MF /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut.d --serialize-diagnostics /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut.dia -c /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m -o /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut.o -index-unit-output-path /Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut.o
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:188:30: warning: 'NSControlKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  188 |     if (self.modifierFlags & NSControlKeyMask) chars[count++] = kControlUnicode;
+      |                              ^~~~~~~~~~~~~~~~
+      |                              NSEventModifierFlagControl
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:183:35: note: 'NSControlKeyMask' has been explicitly marked deprecated here
+  183 | static const NSEventModifierFlags NSControlKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagControl", macos(10.0,10.12)) = NSEventModifierFlagControl;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:189:30: warning: 'NSAlternateKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  189 |     if (self.modifierFlags & NSAlternateKeyMask) chars[count++] = kOptionUnicode;
+      |                              ^~~~~~~~~~~~~~~~~~
+      |                              NSEventModifierFlagOption
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:184:35: note: 'NSAlternateKeyMask' has been explicitly marked deprecated here
+  184 | static const NSEventModifierFlags NSAlternateKeyMask          API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagOption", macos(10.0,10.12)) = NSEventModifierFlagOption;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:190:30: warning: 'NSShiftKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  190 |     if (self.modifierFlags & NSShiftKeyMask) chars[count++] = kShiftUnicode;
+      |                              ^~~~~~~~~~~~~~
+      |                              NSEventModifierFlagShift
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:182:35: note: 'NSShiftKeyMask' has been explicitly marked deprecated here
+  182 | static const NSEventModifierFlags NSShiftKeyMask              API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagShift", macos(10.0,10.12)) = NSEventModifierFlagShift;
+      |                                   ^
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:191:30: warning: 'NSCommandKeyMask' is deprecated: first deprecated in macOS 10.12 [-Wdeprecated-declarations]
+  191 |     if (self.modifierFlags & NSCommandKeyMask) chars[count++] = kCommandUnicode;
+      |                              ^~~~~~~~~~~~~~~~
+      |                              NSEventModifierFlagCommand
+In module 'AppKit' imported from /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASKeyCodes.h:2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h:185:35: note: 'NSCommandKeyMask' has been explicitly marked deprecated here
+  185 | static const NSEventModifierFlags NSCommandKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagCommand", macos(10.0,10.12)) = NSEventModifierFlagCommand;
+      |                                   ^
+4 warnings generated.
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:188:30: 'NSControlKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:189:30: 'NSAlternateKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:190:30: 'NSShiftKeyMask' is deprecated: first deprecated in macOS 10.12
+
+/Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods/MASShortcut/Framework/MASShortcut.m:191:30: 'NSCommandKeyMask' is deprecated: first deprecated in macOS 10.12
+
+Libtool /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Products/Debug/MASShortcut/libMASShortcut.a normal (in target 'MASShortcut' from project 'Pods')
+    cd /Users/franciscoandre/Downloads/FastFinder-0.1.1/Pods
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only arm64 -D -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -L/Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Products/Debug/MASShortcut -filelist /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut.LinkFileList -dependency_info /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Intermediates.noindex/Pods.build/Debug/MASShortcut.build/Objects-normal/arm64/MASShortcut_libtool_dependency_info.dat -o /Users/franciscoandre/Library/Developer/Xcode/DerivedData/FastFinder-byhbiufvqawlvkasbvkjfcnssnna/Build/Products/Debug/MASShortcut/libMASShortcut.a
+
+libtool: warning: 'MASShortcutView+Bindings.o' has no symbols
+
+'MASShortcutView+Bindings.o' has no symbols
+
+
+
+Build succeeded    16/06/26, 19:48    3.4 seconds
