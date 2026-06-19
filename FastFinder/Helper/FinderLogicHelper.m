@@ -7,247 +7,424 @@
 //
 
 #import "FinderLogicHelper.h"
-
-#import <ScriptingBridge/ScriptingBridge.h>
-#import "Finder.h"
-#import "SystemEvents.h"
-
+#import <Cocoa/Cocoa.h>
 #import "UserSettingsHelper.h"
 
-//CONFIGURATION
-
-//for first launch
 static CGFloat const DEFAULT_FINDER_HEIGHT = 550;
 
+@interface FinderLogicHelper ()
+@property (strong, nullable) NSRunningApplication *previousActiveApp;
+@end
 
 @implementation FinderLogicHelper {
-    FinderApplication * finder;
-    
     CGFloat screenHeight;
     CGFloat screenWidth;
-
-    NSInteger idOfMainVisorFinderWindow;
-    NSInteger idOfVisorFinderWindow;
     CGFloat lastFinderHeight;
 }
 
-
 static FinderLogicHelper *instance = nil;
+static dispatch_once_t onceToken;
 
-+(FinderLogicHelper*)getInstance {
-    @synchronized(self) {
-        if(instance==nil) {
-            instance = [FinderLogicHelper new];
-            
-            //defaults values
-            CGRect screenRect = [[NSScreen mainScreen] frame];
-            instance->screenWidth = screenRect.size.width;
-            instance->screenHeight = screenRect.size.height;
-        }
-    }
++ (FinderLogicHelper*)getInstance {
+    dispatch_once(&onceToken, ^{
+        instance = [FinderLogicHelper new];
+        [instance updateScreenDimensions];
+        [instance observeScreenChanges];
+    });
     return instance;
 }
 
--(void) processFinderLogic {
-    finder = [SBApplication applicationWithBundleIdentifier:@"com.apple.Finder"];
-//    SystemEventsApplication * systEvt = [SBApplication applicationWithBundleIdentifier:@"com.apple.SystemEvents"]; //to send shortcuts to the app (https://github.com/tcurdt/shellhere/blob/master/main.m#L114)
-    
-    
-    NSLog(@"Frontmost : %hhd | Visible : %hhd", finder.frontmost, finder.visible);
-    
-    [self show:!finder.frontmost finder:finder];
+- (void)updateScreenDimensions {
+    CGRect screenRect = [[NSScreen mainScreen] frame];
+    screenWidth = screenRect.size.width;
+    screenHeight = screenRect.size.height;
 }
 
+- (void)observeScreenChanges {
+    [[NSNotificationCenter defaultCenter] addObserver:self
+                                             selector:@selector(screenParametersDidChange:)
+                                                 name:NSApplicationDidChangeScreenParametersNotification
+                                               object:nil];
+}
 
--(void) show:(BOOL)show finder:(FinderApplication*)finder {
-    SBElementArray * finderWindows = finder.FinderWindows;
-    FinderWindow *finderWindow;
-    
-//    NSLog(@"finderHeight : %f", finderHeight);
-    
-    BOOL animated = [UserSettingsHelper getInstance].animated;
-    
-    
-    if (show) {
-        NSLog(@"Show finder");
-        //[finder activate];
-        [self runCommand:@"open -j -a Finder"]; //activate without moving window when it outside of screen
-        finder.visible = YES;
+- (void)screenParametersDidChange:(NSNotification *)notification {
+    [self updateScreenDimensions];
+}
 
-        finderWindow = [self getFinderWindowFromWindows:finderWindows]; //it has to be done after finder.visible = YES
-        
-        //set size on first time
-        if (lastFinderHeight == 0) {
-            lastFinderHeight = DEFAULT_FINDER_HEIGHT;
-            [finderWindow setBounds:NSMakeRect(0, screenHeight, screenWidth, lastFinderHeight)]; //we set following bounds : {toutAGaucheDeLecran, enDehorsDeLecranEnBas_pourEtreInvisible, tailleEcran, lastFinderHeight)}
+- (void)processFinderLogic {
+    NSLog(@"[FinderLogicHelper] processFinderLogic called");
+    NSArray<NSRunningApplication*> *apps = [NSRunningApplication runningApplicationsWithBundleIdentifier:@"com.apple.finder"];
+    NSRunningApplication *finderApp = apps.firstObject;
+    if (!finderApp) {
+        NSLog(@"[FinderLogicHelper] Finder application not found");
+        return;
+    }
+    
+    // Save the previously active application before we activate Finder
+    NSRunningApplication *frontApp = [[NSWorkspace sharedWorkspace] frontmostApplication];
+    NSString *ownBundleId = [[NSBundle mainBundle] bundleIdentifier];
+    if (frontApp && 
+        ![frontApp.bundleIdentifier isEqualToString:@"com.apple.finder"] && 
+        ![frontApp.bundleIdentifier isEqualToString:ownBundleId]) {
+        self.previousActiveApp = frontApp;
+        NSLog(@"[FinderLogicHelper] Saved previous active app: %@", frontApp.bundleIdentifier);
+    }
+    
+    // Check if Finder is the frontmost application AND the visor window is currently active/on-screen
+    AXUIElementRef visor = [self copyVisorWindowElement];
+    BOOL isVisorOnScreen = NO;
+    if (visor) {
+        CGRect bounds = [self getFinderWindowBounds:visor];
+        // If the window's y position is above the bottom of the screen (offscreen threshold), it is on-screen
+        if (bounds.origin.y < self->screenHeight - 50) {
+            isVisorOnScreen = YES;
         }
+        CFRelease(visor);
+    }
+    
+    BOOL finderIsActive = finderApp.active;
+    NSLog(@"[FinderLogicHelper] Finder active: %d, visor on screen: %d", finderIsActive, isVisorOnScreen);
+    
+    if (finderIsActive && isVisorOnScreen) {
+        [self show:NO];
+    } else {
+        [self show:YES];
+    }
+}
+
+- (AXUIElementRef)copyFinderWindowElement {
+    NSArray<NSRunningApplication*> *apps = [NSRunningApplication runningApplicationsWithBundleIdentifier:@"com.apple.finder"];
+    NSRunningApplication *finderApp = apps.firstObject;
+    if (!finderApp) return NULL;
+    
+    pid_t pid = finderApp.processIdentifier;
+    AXUIElementRef finderElement = AXUIElementCreateApplication(pid);
+    if (!finderElement) return NULL;
+    
+    AXUIElementRef windowElement = NULL;
+    
+    // 1. Try focused window first
+    AXUIElementRef focusedWindow = NULL;
+    AXError err = AXUIElementCopyAttributeValue(finderElement, kAXFocusedWindowAttribute, (CFTypeRef *)&focusedWindow);
+    if (err == kAXErrorSuccess && focusedWindow) {
+        CFStringRef subrole = NULL;
+        AXUIElementCopyAttributeValue(focusedWindow, kAXSubroleAttribute, (CFTypeRef *)&subrole);
         
+        if (subrole && CFStringCompare(subrole, kAXStandardWindowSubrole, 0) == kCFCompareEqualTo) {
+            windowElement = focusedWindow;
+        } else {
+            CFRelease(focusedWindow);
+        }
+        if (subrole) CFRelease(subrole);
+    }
+    
+    // 2. If not found, scan all windows for the first standard window
+    if (!windowElement) {
+        CFArrayRef windows = NULL;
+        err = AXUIElementCopyAttributeValue(finderElement, kAXWindowsAttribute, (CFTypeRef *)&windows);
+        if (err == kAXErrorSuccess && windows) {
+            CFIndex count = CFArrayGetCount(windows);
+            for (CFIndex i = 0; i < count; i++) {
+                AXUIElementRef win = (AXUIElementRef)CFArrayGetValueAtIndex(windows, i);
+                CFStringRef subrole = NULL;
+                AXUIElementCopyAttributeValue(win, kAXSubroleAttribute, (CFTypeRef *)&subrole);
+                
+                if (subrole && CFStringCompare(subrole, kAXStandardWindowSubrole, 0) == kCFCompareEqualTo) {
+                    windowElement = win;
+                    CFRetain(windowElement);
+                    if (subrole) CFRelease(subrole);
+                    break;
+                }
+                if (subrole) CFRelease(subrole);
+            }
+            CFRelease(windows);
+        }
+    }
+    
+    CFRelease(finderElement);
+    return windowElement;
+}
+
+- (NSString *)getWindowTitle:(AXUIElementRef)window {
+    CFStringRef title = NULL;
+    AXUIElementCopyAttributeValue(window, kAXTitleAttribute, (CFTypeRef *)&title);
+    NSString *titleStr = title ? (__bridge NSString *)title : @"";
+    if (title) CFRelease(title);
+    return titleStr;
+}
+
+- (AXUIElementRef)copyVisorWindowElement {
+    NSArray<NSRunningApplication*> *apps = [NSRunningApplication runningApplicationsWithBundleIdentifier:@"com.apple.finder"];
+    NSRunningApplication *finderApp = apps.firstObject;
+    if (!finderApp) return NULL;
+    
+    pid_t pid = finderApp.processIdentifier;
+    AXUIElementRef finderElement = AXUIElementCreateApplication(pid);
+    if (!finderElement) return NULL;
+    
+    AXUIElementRef visorWindow = NULL;
+    
+    CFArrayRef windows = NULL;
+    AXError err = AXUIElementCopyAttributeValue(finderElement, kAXWindowsAttribute, (CFTypeRef *)&windows);
+    if (err == kAXErrorSuccess && windows) {
+        CFIndex count = CFArrayGetCount(windows);
+        for (CFIndex i = 0; i < count; i++) {
+            AXUIElementRef win = (AXUIElementRef)CFArrayGetValueAtIndex(windows, i);
+            
+            CFStringRef subrole = NULL;
+            AXUIElementCopyAttributeValue(win, kAXSubroleAttribute, (CFTypeRef *)&subrole);
+            if (subrole) {
+                if (CFStringCompare(subrole, kAXStandardWindowSubrole, 0) == kCFCompareEqualTo) {
+                    CGRect bounds = [self getFinderWindowBounds:win];
+                    
+                    // Match window spanning screenWidth at left coordinate 0
+                    CGFloat leftDiff = fabs(bounds.origin.x);
+                    CGFloat widthDiff = fabs(bounds.size.width - screenWidth);
+                    
+                    if (leftDiff < 15 && bounds.size.width >= screenWidth - 250) {
+                        visorWindow = win;
+                        CFRetain(visorWindow);
+                        CFRelease(subrole);
+                        break;
+                    }
+                }
+                CFRelease(subrole);
+            }
+        }
+        CFRelease(windows);
+    }
+    
+    CFRelease(finderElement);
+    return visorWindow;
+}
+
+- (AXUIElementRef)ensureFinderWindowExists {
+    AXUIElementRef window = [self copyVisorWindowElement];
+    if (window) {
+        return window;
+    }
+    
+    NSLog(@"[FinderLogicHelper] No visor window found. Creating a new one...");
+    NSTask *task = [[NSTask alloc] init];
+    [task setLaunchPath:@"/usr/bin/osascript"];
+    [task setArguments:@[@"-e", @"tell application \"Finder\" to make new Finder window"]];
+    [task launch];
+    [task waitUntilExit];
+    
+    // Wait up to 500ms for the window to appear
+    AXUIElementRef newWin = NULL;
+    for (int i = 0; i < 10; i++) {
+        usleep(50000); // 50ms
+        newWin = [self copyFinderWindowElement];
+        if (newWin) break;
+    }
+    
+    if (newWin) {
+        if (self->lastFinderHeight == 0) {
+            self->lastFinderHeight = DEFAULT_FINDER_HEIGHT;
+        }
+        // Configure it to the visor bounds at the bottom of the screen (off-screen)
+        [self setFinderWindowBounds:NSMakeRect(0, self->screenHeight, self->screenWidth, self->lastFinderHeight) window:newWin];
+        return newWin;
+    }
+    
+    return NULL;
+}
+
+- (void)setFinderWindowPosition:(NSPoint)point window:(AXUIElementRef)window {
+    if (!window) return;
+    CGPoint cgPoint = CGPointMake(point.x, point.y);
+    AXValueRef positionValue = AXValueCreate(kAXValueTypeCGPoint, &cgPoint);
+    if (positionValue) {
+        AXUIElementSetAttributeValue(window, kAXPositionAttribute, positionValue);
+        CFRelease(positionValue);
+    }
+}
+
+- (void)setFinderWindowBounds:(NSRect)rect window:(AXUIElementRef)window {
+    if (!window) return;
+    
+    CGPoint cgPoint = CGPointMake(rect.origin.x, rect.origin.y);
+    AXValueRef positionValue = AXValueCreate(kAXValueTypeCGPoint, &cgPoint);
+    if (positionValue) {
+        AXUIElementSetAttributeValue(window, kAXPositionAttribute, positionValue);
+        CFRelease(positionValue);
+    }
+    
+    CGSize cgSize = CGSizeMake(rect.size.width, rect.size.height);
+    AXValueRef sizeValue = AXValueCreate(kAXValueTypeCGSize, &cgSize);
+    if (sizeValue) {
+        AXUIElementSetAttributeValue(window, kAXSizeAttribute, sizeValue);
+        CFRelease(sizeValue);
+    }
+}
+
+- (CGRect)getFinderWindowBounds:(AXUIElementRef)window {
+    if (!window) return CGRectZero;
+    
+    CGPoint pos = CGPointZero;
+    AXValueRef positionValue = NULL;
+    AXError err = AXUIElementCopyAttributeValue(window, kAXPositionAttribute, (CFTypeRef *)&positionValue);
+    if (err == kAXErrorSuccess && positionValue) {
+        AXValueGetValue(positionValue, kAXValueTypeCGPoint, &pos);
+        CFRelease(positionValue);
+    }
+    
+    CGSize size = CGSizeZero;
+    AXValueRef sizeValue = NULL;
+    err = AXUIElementCopyAttributeValue(window, kAXSizeAttribute, (CFTypeRef *)&sizeValue);
+    if (err == kAXErrorSuccess && sizeValue) {
+        AXValueGetValue(sizeValue, kAXValueTypeCGSize, &size);
+        CFRelease(sizeValue);
+    }
+    
+    return CGRectMake(pos.x, pos.y, size.width, size.height);
+}
+
+- (void)show:(BOOL)show {
+    BOOL animated = [UserSettingsHelper getInstance].animated;
+    NSArray<NSRunningApplication*> *apps = [NSRunningApplication runningApplicationsWithBundleIdentifier:@"com.apple.finder"];
+    NSRunningApplication *finderApp = apps.firstObject;
+    if (!finderApp) return;
+
+    if (show) {
+        // 1. Ensure Finder is active
+        [finderApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+        NSAppleScript *activateScript = [[NSAppleScript alloc] initWithSource:@"tell application \"Finder\" to activate"];
+        [activateScript executeAndReturnError:nil];
+        
+        // 2. Ensure a visor window exists and get it
+        AXUIElementRef window = [self ensureFinderWindowExists];
+        if (!window) return;
+        
+        if (self->lastFinderHeight == 0) {
+            self->lastFinderHeight = DEFAULT_FINDER_HEIGHT;
+        }
+
+        // 3. Bring window to front
+        AXUIElementSetAttributeValue(window, kAXMainAttribute, kCFBooleanTrue);
+
+        // 4. Place initial bounds (off-screen bottom) if it's not already showing
+        CGRect bounds = [self getFinderWindowBounds:window];
+        if (bounds.origin.y >= self->screenHeight - 10) {
+            [self setFinderWindowBounds:NSMakeRect(0, self->screenHeight, self->screenWidth, self->lastFinderHeight) window:window];
+        }
+
+        // 5. Animate or set final position
         if (animated) {
-            [self animateOffsetWindow:finderWindow directionUp:YES completionHandler:nil];
+            [self animateFinderShowWithWindow:window];
+        } else {
+            [self setFinderWindowPosition:NSMakePoint(0, self->screenHeight - self->lastFinderHeight) window:window];
+            CFRelease(window);
         }
     } else {
-        NSLog(@"Hide finder");
-        
-        //experimental : reopen last closed window/tab; unfortunately, there is no way to distinguish tabs from window…
-        if ([self frontmostWindowIsTabOfMainWindow:finderWindows]) {
-            idOfVisorFinderWindow = ((FinderWindow*)finderWindows[0]).id; //show tab of main window
-        } else { //frontmost window isn't mainWindow nor a tab of mainWindow
-//            ((FinderWindow*)finderWindows[0]).index++;
-            for (int i = 0; i < [self getMainWindow:finderWindows].index; i++) {
-                ((FinderWindow*)finderWindows[i]).index++; //send all windows which are above mainWindow to back
-            }
-            [self getMainWindow:finderWindows].index = 1; //send mainWindow to front
-            idOfVisorFinderWindow = idOfMainVisorFinderWindow; //restore main window
+        AXUIElementRef window = [self copyVisorWindowElement];
+        if (!window) {
+            return;
         }
         
-        finderWindow = [self getFinderWindowFromWindows:finderWindows];
-        CGFloat finderHeight = finderWindow.bounds.size.height;
-
+        CGRect windowBounds = [self getFinderWindowBounds:window];
+        CGFloat finderHeight = windowBounds.size.height;
         if (finderHeight != 0) {
-            lastFinderHeight = finderHeight;
+            self->lastFinderHeight = finderHeight;
         }
-        
-        if (animated) {
-            [self animateOffsetWindow:finderWindow directionUp:NO completionHandler:^{
-                //if the frontmost window (not finder one) at the time of making the shortcut takes the whole screen (window.bounds == screen.bounds)
 
-//                finder.frontmost = NO; //use this to allow working "Show in Finder" but experience is not as well as with finder.visible
-                finder.visible = NO; //this is what causes the glitch that is visible when there is no other window behind, because when you reactivate the finder after hiding it, it restores position
-                
-                //if the frontmost window (not finder one) at the time of making the shortcut does NOT take the whole screen (window.bounds != screen.bounds), but the problem of this version is that the fact of not setting finder visible=NO, causes that if we click manually on Finder dock icon, it stays at its position on bottom…
-//                finder.frontmost = NO;
-////                finder.visible = NO;
-//                [finderWindow setPosition:NSMakePoint(-1440, 900)];
+        if (animated) {
+            __weak typeof(self) weakSelf = self;
+            [self animateFinderHideWithWindow:window completion:^{
+                __strong typeof(weakSelf) strongSelf = weakSelf;
+                if (strongSelf && strongSelf.previousActiveApp) {
+                    NSString *ownBundleId = [[NSBundle mainBundle] bundleIdentifier];
+                    if (![strongSelf.previousActiveApp.bundleIdentifier isEqualToString:ownBundleId]) {
+                        [strongSelf.previousActiveApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+                    }
+                    strongSelf.previousActiveApp = nil;
+                }
             }];
         } else {
-            finder.visible = NO;
-        }
-    }
-}
-
--(FinderWindow*) getFinderWindowFromWindows:(SBElementArray*)finderWindows {
-    FinderWindow *finderWindow = nil;
-
-    if (finderWindows.count > 1) {
-        finderWindow = [self getMainWindow:finderWindows];
-        finderWindow.index = 1;
-    }
-    
-    if (finderWindow == nil) {
-        NSLog(@"Window not found, taking the frontmost one");
-        if (finderWindows.count > 0) {
-            finderWindow = finderWindows[0];
-        } else {
-            //Code to open a new Finder window. Currently it doesn't work well so I remove it.
-//            NSURL *u = [NSURL fileURLWithPath:@"/tmp"];
-//            FinderFinderWindow *w = [[[finder classForScriptingClass:@"Finder window"] alloc] init];
-//                                       [[finder FinderWindows] addObject:w];
-//                                       [w setTarget:u];
-
-//            [self runCommand:@"osascript -e \"tell application \"Finder\" to make new Finder window\""];
-        }
-        idOfMainVisorFinderWindow = finderWindow.id;
-        idOfVisorFinderWindow = finderWindow.id;
-    }
-    
-//    NSLog(@"Window : id:%ld, name:%@, index:%ld, idOfVisorFinderWindow:%ld", finderWindow.id, finderWindow.name, finderWindow.index, idOfVisorFinderWindow);
-    
-    //idOfVisorFinderWindow = finderWindow.id;
-    return finderWindow;
-}
-
-
-- (void)animateOffsetWindow:(FinderWindow *)finderWindow directionUp:(BOOL)directionUp completionHandler:(void (^)(void))completionHandler {
-    NSTimeInterval t;
-    NSDate* date = [NSDate date];
-    float animationSpeed = [UserSettingsHelper getInstance].animationVelocity;
-    
-    while (animationSpeed >= (t = -[date timeIntervalSinceNow])) {
-        float k = t / animationSpeed; //k varie de 0 à 1
-        float kAccordingToDirection = directionUp ? 1 - k : k;
-        
-//        NSLog(@"kAccordingToDirection = %f", kAccordingToDirection);
-        
-        float offset = kAccordingToDirection * lastFinderHeight + (screenHeight - lastFinderHeight);
-//        NSLog(@"offset = %f", offset);
-        [finderWindow setPosition:NSMakePoint(0, offset)];
-        
-        usleep(3000);
-    }
-    
-    //a last move to be sure to be on the right place (in the end it only works for SHOW because when the finder is down, MacOS does not allow its frame to go lower than its status bar)
-    float kAccordingToDirection = directionUp ? 0 : 1;
-    float offset = kAccordingToDirection * lastFinderHeight + (screenHeight - lastFinderHeight);
-    NSLog(@"offset = %f", offset);
-    [finderWindow setPosition:NSMakePoint(0, offset)];
-    
-    
-    if (completionHandler)
-        completionHandler();
-}
-
-
--(FinderWindow*) getMainWindow:(SBElementArray*)finderWindows {
-    FinderWindow *mainWindow;
-    for (FinderWindow *finderWin in finderWindows) {
-        //NSLog(@"win : %@", finderWin.properties); //this can cause glitch…
-        
-        if (finderWin.id == idOfVisorFinderWindow) {
-            mainWindow = finderWin;
-            break;
-        }
-    }
-    
-    //don't really know why i have to do this a second time, but without this it doesn't work
-    if (mainWindow.id != idOfVisorFinderWindow) {
-        NSLog(@"Window isn't the good one, searching for the good one…");
-        for (FinderWindow *finderWin in finderWindows) {
-            if (finderWin.id == idOfVisorFinderWindow) {
-                NSLog(@"Window finally found !");
-                mainWindow = finderWin;
-                break;
+            [self setFinderWindowPosition:NSMakePoint(0, self->screenHeight) window:window];
+            CFRelease(window);
+            
+            if (self.previousActiveApp) {
+                NSString *ownBundleId = [[NSBundle mainBundle] bundleIdentifier];
+                if (![self.previousActiveApp.bundleIdentifier isEqualToString:ownBundleId]) {
+                    [self.previousActiveApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+                }
+                self.previousActiveApp = nil;
             }
         }
     }
-    
-    return mainWindow;
 }
 
--(BOOL) frontmostWindowIsTabOfMainWindow:(SBElementArray*)finderWindows {
-    FinderWindow *frontmostWindow = (FinderWindow*)finderWindows[0];
-    FinderWindow *mainWindow = [self getMainWindow:finderWindows];
-    
-    if (CGRectEqualToRect(frontmostWindow.bounds, mainWindow.bounds) && CGPointEqualToPoint(frontmostWindow.position, mainWindow.position)) {
-        return YES;
-    }
-    
-    return NO;
+- (void)animateFinderShowWithWindow:(AXUIElementRef)window {
+    float animationSpeed = [UserSettingsHelper getInstance].animationVelocity;
+    NSDate *startDate = [NSDate date];
+    CGFloat targetHeight = lastFinderHeight;
+    CGFloat targetScreenHeight = screenHeight;
+
+    dispatch_source_t timer = dispatch_source_create(DISPATCH_SOURCE_TYPE_TIMER, 0, 0, dispatch_get_main_queue());
+    dispatch_source_set_timer(timer, DISPATCH_TIME_NOW, 8 * NSEC_PER_MSEC, 2 * NSEC_PER_MSEC);
+
+    __weak typeof(self) weakSelf = self;
+    dispatch_source_set_event_handler(timer, ^{
+        __strong typeof(weakSelf) strongSelf = weakSelf;
+        if (!strongSelf) {
+            dispatch_source_cancel(timer);
+            return;
+        }
+        
+        double elapsed = -[startDate timeIntervalSinceNow];
+        if (elapsed >= animationSpeed) {
+            dispatch_source_cancel(timer);
+            [strongSelf setFinderWindowPosition:NSMakePoint(0, targetScreenHeight - targetHeight) window:window];
+            CFRelease(window);
+            return;
+        }
+        float k = elapsed / animationSpeed;
+        float offset = (1 - k) * targetHeight + (targetScreenHeight - targetHeight);
+        [strongSelf setFinderWindowPosition:NSMakePoint(0, offset) window:window];
+    });
+
+    dispatch_resume(timer);
 }
 
-#pragma mark - Misc
+- (void)animateFinderHideWithWindow:(AXUIElementRef)window completion:(void (^)(void))completion {
+    float animationSpeed = [UserSettingsHelper getInstance].animationVelocity;
+    NSDate *startDate = [NSDate date];
+    CGFloat targetHeight = lastFinderHeight;
+    CGFloat targetScreenHeight = screenHeight;
 
-- (NSString *)runCommand:(NSString *)commandToRun {
-    NSTask *task = [[NSTask alloc] init];
-    [task setLaunchPath:@"/bin/sh"];
-    
-    NSArray *arguments = [NSArray arrayWithObjects:
-                          @"-c" ,
-                          [NSString stringWithFormat:@"%@", commandToRun],
-                          nil];
-    NSLog(@"run command:%@", commandToRun);
-    [task setArguments:arguments];
-    
-    NSPipe *pipe = [NSPipe pipe];
-    [task setStandardOutput:pipe];
-    
-    NSFileHandle *file = [pipe fileHandleForReading];
-    
-    [task launch];
-    
-    NSData *data = [file readDataToEndOfFile];
-    
-    NSString *output = [[NSString alloc] initWithData:data encoding:NSUTF8StringEncoding];
-    return output;
+    dispatch_source_t timer = dispatch_source_create(DISPATCH_SOURCE_TYPE_TIMER, 0, 0, dispatch_get_main_queue());
+    dispatch_source_set_timer(timer, DISPATCH_TIME_NOW, 8 * NSEC_PER_MSEC, 2 * NSEC_PER_MSEC);
+
+    __weak typeof(self) weakSelf = self;
+    dispatch_source_set_event_handler(timer, ^{
+        __strong typeof(weakSelf) strongSelf = weakSelf;
+        if (!strongSelf) {
+            dispatch_source_cancel(timer);
+            return;
+        }
+        
+        double elapsed = -[startDate timeIntervalSinceNow];
+        if (elapsed >= animationSpeed) {
+            dispatch_source_cancel(timer);
+            [strongSelf setFinderWindowPosition:NSMakePoint(0, targetScreenHeight) window:window];
+            if (completion) {
+                completion();
+            }
+            CFRelease(window);
+            return;
+        }
+        float k = elapsed / animationSpeed;
+        float offset = k * targetHeight + (targetScreenHeight - targetHeight);
+        [strongSelf setFinderWindowPosition:NSMakePoint(0, offset) window:window];
+    });
+
+    dispatch_resume(timer);
+}
+
+- (void)dealloc {
+    [[NSNotificationCenter defaultCenter] removeObserver:self];
 }
 
 @end

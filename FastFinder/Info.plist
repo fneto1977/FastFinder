@@ -17,15 +17,17 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.1.1</string>
+	<string>0.1.2</string>
 	<key>CFBundleVersion</key>
-	<string>2</string>
+	<string>3</string>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.utilities</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
 	<key>NSAppleEventsUsageDescription</key>
 	<string>Used to control the Finder window.</string>
+	<key>NSAccessibilityUsageDescription</key>
+	<string>FastFinder needs accessibility access to detect the Finder window state and bring it to the front.</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright © 2018 Anthonin Cocagne. All rights reserved.</string>
 	<key>NSMainStoryboardFile</key>

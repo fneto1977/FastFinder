@@ -12,8 +12,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface FinderLogicHelper : NSObject
 
-+(FinderLogicHelper*)getInstance;
--(void) processFinderLogic;
++ (FinderLogicHelper*)getInstance;
+- (void) processFinderLogic;
 
 @end
 

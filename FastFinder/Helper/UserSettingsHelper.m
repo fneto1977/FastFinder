@@ -7,7 +7,7 @@
 //
 
 #import "UserSettingsHelper.h"
-#import <ServiceManagement/ServiceManagement.h>
+#import <ServiceManagement/SMAppService.h>
 
 static NSString *const kSettingsLaunchOnStartup = @"settings_launchOnStartup";
 static NSString *const kSettingsAnimated = @"settings_animated";
@@ -16,51 +16,57 @@ static NSString *const kSettingsAnimationVelocity = @"settings_animationVelocity
 @implementation UserSettingsHelper
 
 static UserSettingsHelper *instance = nil;
+static dispatch_once_t onceToken;
 
-+(UserSettingsHelper*)getInstance {
-    @synchronized(self) {
-        if(instance==nil) {
-            instance = [UserSettingsHelper new];
-            [instance restoreSettings];
-        }
-    }
++ (UserSettingsHelper*)getInstance {
+    dispatch_once(&onceToken, ^{
+        instance = [[UserSettingsHelper alloc] init];
+        [instance restoreSettings];
+    });
     return instance;
 }
 
--(void) setDefaultsSettings {
-    self.launchOnStartup = NO; //should be YES but currently feature isn't working so I disable it
+- (void) setDefaultsSettings {
+    self.launchOnStartup = NO;
     self.animated = YES;
     self.animationVelocity = 0.4;
 }
 
--(void) restoreSettings {
+- (void) restoreSettings {
     NSUserDefaults *defaults = [NSUserDefaults standardUserDefaults];
     _launchOnStartup = [defaults boolForKey:kSettingsLaunchOnStartup];
     _animated = [defaults boolForKey:kSettingsAnimated];
     _animationVelocity = [defaults doubleForKey:kSettingsAnimationVelocity];
 }
 
-
 #pragma mark - Setters
 
--(void) setLaunchOnStartup:(BOOL)launchOnStartup {
+- (void) setLaunchOnStartup:(BOOL)launchOnStartup {
     if (_launchOnStartup != launchOnStartup) {
         _launchOnStartup = launchOnStartup;
         [[NSUserDefaults standardUserDefaults] setBool:launchOnStartup forKey:kSettingsLaunchOnStartup];
-        
-        //has to be fixed with : https://theswiftdev.com/2017/10/27/how-to-launch-a-macos-app-at-login/ . for now, please add it manually to login items in System Preferences
-        SMLoginItemSetEnabled ((__bridge CFStringRef)@"com.acocagne.FastFinder", launchOnStartup); // NO to cancel launch at login
+
+        NSError *error = nil;
+        if (launchOnStartup) {
+            if (![SMAppService.mainAppService registerAndReturnError:&error]) {
+                NSLog(@"Failed to enable login item: %@", error);
+            }
+        } else {
+            if (![SMAppService.mainAppService unregisterAndReturnError:&error]) {
+                NSLog(@"Failed to disable login item: %@", error);
+            }
+        }
     }
 }
 
--(void) setAnimated:(BOOL)animated {
+- (void) setAnimated:(BOOL)animated {
     if (_animated != animated) {
         _animated = animated;
         [[NSUserDefaults standardUserDefaults] setBool:animated forKey:kSettingsAnimated];
     }
 }
 
--(void) setAnimationVelocity:(double)animationVelocity {
+- (void) setAnimationVelocity:(double)animationVelocity {
     if (_animationVelocity != animationVelocity) {
         _animationVelocity = animationVelocity;
         [[NSUserDefaults standardUserDefaults] setDouble:animationVelocity forKey:kSettingsAnimationVelocity];

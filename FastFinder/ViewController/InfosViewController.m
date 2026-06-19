@@ -24,7 +24,7 @@
 
 -(void) setVersionNumber {
     NSDictionary *infoDict = [[NSBundle mainBundle] infoDictionary];
-    NSString *appVersion = [infoDict objectForKey:@"CFBundleShortVersionString"]; // example: 1.0.0
+    NSString *appVersion = infoDict[@"CFBundleShortVersionString"]; // example: 1.0.0
     _versionNumberLabel.stringValue = appVersion;
 }
 

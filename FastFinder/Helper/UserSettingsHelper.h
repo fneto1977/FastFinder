@@ -12,12 +12,18 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface UserSettingsHelper : NSObject
 
-@property(nonatomic) BOOL launchOnStartup;
-@property(nonatomic) BOOL animated;
-@property(nonatomic) double animationVelocity;
+@property (nonatomic) BOOL launchOnStartup;
+@property (nonatomic) BOOL animated;
+@property (nonatomic) double animationVelocity;
 
-+(UserSettingsHelper*)getInstance;
--(void) setDefaultsSettings;
++ (UserSettingsHelper*)getInstance;
+- (void) setDefaultsSettings;
+- (void) restoreSettings;
+
+// Setters
+- (void) setLaunchOnStartup:(BOOL)launchOnStartup;
+- (void) setAnimated:(BOOL)animated;
+- (void) setAnimationVelocity:(double)animationVelocity;
 
 @end
 
