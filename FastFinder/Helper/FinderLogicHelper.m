@@ -62,7 +62,10 @@ static dispatch_once_t onceToken;
     
     // Save the previously active application before we activate Finder
     NSRunningApplication *frontApp = [[NSWorkspace sharedWorkspace] frontmostApplication];
-    if (frontApp && ![frontApp.bundleIdentifier isEqualToString:@"com.apple.finder"]) {
+    NSString *ownBundleId = [[NSBundle mainBundle] bundleIdentifier];
+    if (frontApp && 
+        ![frontApp.bundleIdentifier isEqualToString:@"com.apple.finder"] && 
+        ![frontApp.bundleIdentifier isEqualToString:ownBundleId]) {
         self.previousActiveApp = frontApp;
         NSLog(@"[FinderLogicHelper] Saved previous active app: %@", frontApp.bundleIdentifier);
     }
@@ -287,6 +290,8 @@ static dispatch_once_t onceToken;
     if (show) {
         // 1. Ensure Finder is active
         [finderApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+        NSAppleScript *activateScript = [[NSAppleScript alloc] initWithSource:@"tell application \"Finder\" to activate"];
+        [activateScript executeAndReturnError:nil];
         
         // 2. Ensure a visor window exists and get it
         AXUIElementRef window = [self ensureFinderWindowExists];
@@ -329,7 +334,10 @@ static dispatch_once_t onceToken;
             [self animateFinderHideWithWindow:window completion:^{
                 __strong typeof(weakSelf) strongSelf = weakSelf;
                 if (strongSelf && strongSelf.previousActiveApp) {
-                    [strongSelf.previousActiveApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+                    NSString *ownBundleId = [[NSBundle mainBundle] bundleIdentifier];
+                    if (![strongSelf.previousActiveApp.bundleIdentifier isEqualToString:ownBundleId]) {
+                        [strongSelf.previousActiveApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+                    }
                     strongSelf.previousActiveApp = nil;
                 }
             }];
@@ -338,7 +346,10 @@ static dispatch_once_t onceToken;
             CFRelease(window);
             
             if (self.previousActiveApp) {
-                [self.previousActiveApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+                NSString *ownBundleId = [[NSBundle mainBundle] bundleIdentifier];
+                if (![self.previousActiveApp.bundleIdentifier isEqualToString:ownBundleId]) {
+                    [self.previousActiveApp activateWithOptions:NSApplicationActivateIgnoringOtherApps];
+                }
                 self.previousActiveApp = nil;
             }
         }
